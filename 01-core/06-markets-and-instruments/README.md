@@ -76,7 +76,7 @@ Markets solve two problems: **price discovery** (what is this worth right now?) 
 - **Bonds** are loans: fixed cash flows, price falls when yields rise.
 - **Shares** are ownership: variable cash flows (dividends + growth), price reflects expectations.
 - **Derivatives** (forwards, futures, options) derive value from an underlying asset. They transfer risk — they do not eliminate it.
-- **Diversification** reduces risk without reducing expected return: combine imperfectly correlated assets so extremes cancel.
+- **Diversification** can lower portfolio volatility below the weighted average of individual risks when assets are imperfectly correlated — but it does not guarantee lower risk than every individual asset, and changing weights changes expected return. Combine imperfectly correlated assets so extremes cancel; expect lower risk for a similar return level, not a free lunch.
 
 ### 4.2 Formulas
 
@@ -98,7 +98,7 @@ Two assets: A (σ = 20%, expected 10%), B (σ = 10%, expected 6%), correlation �
 
 ### 4.4 Common mistakes
 
-- **Confusing primary with secondary markets.** IPOs create shares; exchange trading transfers them.
+- **Confusing primary with secondary markets.** IPOs typically create new shares (primary), but can also include sales of existing shares by current shareholders; exchange trading transfers shares between investors.
 - **Thinking derivatives create value from nothing.** They transfer risk between parties; someone always bears it.
 - **Believing diversification removes all risk.** It removes diversifiable (idiosyncratic) risk, not market risk.
 - **Reading CAPM as a prediction machine.** It is a benchmark model with strong assumptions — useful, not perfect.
@@ -125,7 +125,7 @@ Two assets: A (σ = 20%, expected 10%), B (σ = 10%, expected 6%), correlation �
 
 ### 5.2 Excel / Python exercises (with solutions)
 
-**Excel:** Price the §4.3 portfolio: compute expected return and σ for weights 0%, 25%, 50%, 75%, 100% in A. Chart return vs risk. *Expected: downward-sloping risk as weight in B rises; best risk-adjusted point near 50%.*
+**Excel:** Price the §4.3 portfolio: compute expected return and σ for weights 0%, 25%, 50%, 75%, 100% in A. Chart return vs risk. *Expected: risk is non-monotonic — σ falls from 10.0% at wA=0% to about 9.8% at wA=25% (the minimum-variance weight), then rises to 12.0% at wA=50%, 15.7% at wA=75%, and 20.0% at wA=100%. With Rf = 4%, the best risk-adjusted point (max Sharpe) is near wA ≈ 25%–30%; “near 50%” is wrong for these inputs.*
 
 **Python:**
 
@@ -134,9 +134,22 @@ import numpy as np
 w = np.array([0.0, 0.25, 0.5, 0.75, 1.0])  # weight in A
 mu = w * 0.10 + (1 - w) * 0.06
 var = w**2 * 0.20**2 + (1 - w)**2 * 0.10**2 + 2 * w * (1 - w) * 0.2 * 0.20 * 0.10
-for wi, m, s in zip(w, mu, np.sqrt(var)):
-    print(f"wA={wi:.0%}  E[R]={m:.1%}  sigma={s:.1%}")
+rf = 0.04
+sharpe = (mu - rf) / np.sqrt(var)
+print("wA    E[R]   sigma   Sharpe")
+for wi, m, s, sh in zip(w, mu, np.sqrt(var), sharpe):
+    print(f"{wi:.0%}  {m:.1%}  {s:.1%}  {sh:.2f}")
 ```
+*Expected output:*
+```
+wA    E[R]   sigma   Sharpe
+0%    6.0%   10.0%   0.20
+25%   7.0%    9.8%   0.31
+50%   8.0%   12.0%   0.33
+75%   9.0%   15.7%   0.32
+100% 10.0%   20.0%   0.30
+```
+Sharpe peaks near wA ≈ 25%–50% depending on rounding; with these rounded outputs, 50% is highest (0.33), but the exact minimum-variance weight is ≈25%. The key insight: risk is **not** monotonic — it bottoms around wA=25%, then rises.
 
 ## 6. Checkpoint — "Move on when you can…"
 

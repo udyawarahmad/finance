@@ -12,7 +12,7 @@
   - last_verified: 2026-12-07
   - Select relevant sessions from the index.
 
-**Notes:** DCF = forecast FCFF → discount at WACC → add terminal value (Gordon growth or exit multiple). EV = sum of discounted FCFF + TV. Equity value = EV − net debt. Intuition: value is the cash a business can pay out, discounted for time and risk.
+**Notes:** DCF = forecast FCFF → discount at WACC → add terminal value (Gordon growth or exit multiple). EV = sum of discounted FCFF + TV. Equity value = EV − net debt (− minority interest − preferred stock if present). The EV→equity bridge assumes net debt = interest-bearing debt − cash; verify there are no other claimants (minority interest, preferred, warrants) before subtracting. Intuition: value is the cash a business can pay out, discounted for time and risk.
 
 **Worked example:** FCFF Year 1–5: $10, $12, $15, $18, $22m. WACC 10%. Terminal at 3% growth: TV = 22×1.03/(0.10−0.03) ≈ $322m. PV of FCFF ≈ $54m; PV of TV ≈ $200m; EV ≈ $254m.
 
@@ -32,7 +32,7 @@
   - last_verified: 2026-12-07
   - Select relevant sessions from the index..
 
-**Notes:** EV/EBITDA for capital-intensive or uneven-depreciation firms; EV/Revenue for early/high-growth; P/E only with care (earnings quality varies, distortive). Comps give market range, not truth. Never average across non-comparable firms.
+**Notes:** EV/EBITDA for capital-intensive or uneven-depreciation firms; EV/Revenue for early/high-growth (may be negative EBITDA); P/E only with care (earnings quality varies, distortive, meaningless if earnings negative). Multiple choice depends on the firm's lifecycle and accounting context — no single multiple fits all. Comps give a market range, not truth. Never average across non-comparable firms; adjust for non-recurring items.
 
 **Worked example:** 5 peers, EV/EBITDA: 8×, 9×, 11×, 12×, 14× → median 11×, mean 10.8×. Apply median to target EBITDA $50m → EV $550m.
 

@@ -52,7 +52,7 @@
   - last_verified: 2026-12-07
   - Select relevant sessions from the index..
 
-**Notes:** Fair value vs price = expected return. DCF for intrinsic value; multiples (P/E, EV/EBITDA, EV/Revenue) for market-relative. Implied return = (fair value / price) − 1 over your horizon. Always show what growth/margin the current price already assumes — that is the real debate.
+**Notes:** Fair value vs price = upside potential, not total return. DCF for intrinsic value; multiples (P/E, EV/EBITDA, EV/Revenue) for market-relative. Price upside = (fair value / price) − 1. Total expected return over a horizon = price upside + expected dividends/distributions, annualised if needed. Always show what growth/margin the current price already assumes — that is the real debate.
 
 **Worked example:** Price implies 25× earnings; peers trade at 18×. To buy, you must believe earnings grow faster, margins expand, or risk falls — name which.
 
@@ -92,11 +92,11 @@
   - last_verified: 2026-12-07
   - Watch Lectures 2 (Linear Algebra), 3 (Probability), 6 (Regression), 7 (VaR), 9 (Volatility) from the index.
 
-**Notes:** Portfolio return is weighted average; risk depends on correlation. Size positions by conviction × risk, not conviction alone. VaR answers "how bad can it get?" — useful but never the whole story. Rebalance on thesis changes, not noise.
+**Notes:** Portfolio return is weighted average; risk depends on correlation. Size positions by conviction × risk, not conviction alone. VaR is a loss threshold at a stated confidence level and horizon (e.g., 1-day 95% VaR = loss not expected to be exceeded 95% of the time) — losses beyond VaR are possible; expected shortfall measures the average loss beyond VaR. Useful but never the whole story. Rebalance on thesis changes, not noise.
 
-**Worked example:** Two stocks ρ=0.3, equal weight → portfolio σ below both single-stock σ. Diversification at work (when correlation < 1).
+**Worked example:** Stock X (σ=20%, E[R]=10%) and Stock Y (σ=15%, E[R]=8%), ρ=0.3, equal weights. Portfolio σ² = 0.25×0.04 + 0.25×0.0225 + 2×0.25×0.3×0.20×0.15 = 0.01 + 0.005625 + 0.0045 = 0.020125 → σ_p ≈ 14.2%. That is below both 20% and 15% — diversification benefit. Caveat: if volatilities differ widely (e.g., 5% vs 30%), an equal-weight portfolio can still sit between them, not below both. Correlation < 1 helps but does not guarantee a portfolio below every component.
 
-**Practice:** Combine two stocks in Python; show portfolio σ vs singles. *Solution: σ falls; quantify benefit.*
+**Practice:** Combine two stocks in Python; show portfolio σ vs singles. *Solution: σ_p with formula; state whether below both components and why/not.*
 
 **Checkpoint — Move on when you can…** build and risk-analyse a 5-stock portfolio with written rationale per position.
 
@@ -174,7 +174,7 @@
 
 **Notes:** Rating = implied return vs required return (hurdle). Price target = fair value at a date — state the assumptions (multiple, growth) behind it. Price targets are estimates, not promises. Update on new information.
 
-**Worked example:** Fair value $100, current $80, hurdle 10% → implied return 25% → Buy. Price target $100 in 12 months (assumes 18× forward earnings).
+**Worked example:** Fair value $100, current $80, hurdle 10% → price upside = (100/80) − 1 = 25%. With no dividends expected, total return ≈ 25% > 10% hurdle → Buy. Price target $100 in 12 months (assumes 18× forward earnings). If a 3% dividend yield is expected, total return ≈ 28%.
 
 **Practice:** Assign rating + price target + "changes my mind" triggers. *Solution: rating follows from numbers.*
 

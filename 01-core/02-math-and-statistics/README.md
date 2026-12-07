@@ -117,7 +117,7 @@ Five annual returns: +10%, −5%, +20%, +5%, −10%.
 *Solution: 0.2 × 0.5 = 0.10.*
 
 **P5.** A regression of stock returns on market returns gives β = 1.2, R² = 0.64. Interpret both.
-*Solution: β = 1.2 means the stock moves ~1.2% per 1% market move (more volatile than market). R² = 0.64 means 64% of variance is explained by the market; 36% is stock-specific.*
+*Solution: β = 1.2 means the stock's return moves ~1.2% per 1% market move (higher market sensitivity than average). Beta measures sensitivity to market movements, not total volatility by itself — a low-beta stock can still be highly volatile if it has large idiosyncratic swings. R² = 0.64 means 64% of variance is explained by the market; 36% is stock-specific.*
 
 ### 5.2 Excel / Python exercises (with solutions)
 

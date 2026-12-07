@@ -61,9 +61,12 @@ Professional rule: **model in Excel when the logic must be inspected; analyse in
 import pandas as pd
 df = pd.read_csv("data.csv")
 df = df.dropna().drop_duplicates()
-df["return"] = df["price"].pct_change()
+df = df.sort_values(["ticker", "date"])
+df["return"] = df.groupby("ticker")["price"].pct_change()
 summary = df.groupby("ticker")["return"].agg(["mean", "std"])
 ```
+
+> **Why:** Always sort before calculating grouped changes. `pct_change()` compares each row with the row directly above it, so unsorted data can mix tickers and produce wrong returns.
 
 **SQL essentials:**
 
@@ -81,7 +84,7 @@ ORDER BY avg_close DESC;
 
 - **Excel:** `Return_t = Price_t/Price_{t−1} − 1` in column B; `=AVERAGE(B2:B13)` for the mean.
 - **Python:** `df["return"] = df["price"].pct_change(); df["return"].mean()`.
-- **SQL (SQLite example):** `SELECT AVG(ret) FROM (SELECT close/LAG(close) OVER (ORDER BY date) - 1 AS ret FROM prices);`
+- **SQL (SQLite example):** `SELECT AVG(ret) FROM (SELECT 1.0 * close / LAG(close) OVER (ORDER BY date) - 1 AS ret FROM prices);`
 
 All three should agree. If they do not, you have a bug — usually a missing row, wrong sort order, or off-by-one in the lag.
 

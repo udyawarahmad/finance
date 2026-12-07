@@ -84,7 +84,7 @@ A small bakery starts with $50,000 of savings (equity) and borrows $30,000 from 
 
 - Assets = $80,000. Liabilities + Equity = $30,000 + $50,000 = $80,000. ✓
 - In year 1 it sells $120,000 of bread (revenue), pays $70,000 in wages/ingredients/rent, and $4,000 in interest. Profit ≈ $120,000 − $70,000 − $4,000 = $46,000.
-- If the owners started with $50,000 and the bakery is now worth $96,000 ($50,000 + $46,000 profit, ignoring cash timing), the return is ($96,000 − $50,000)/$50,000 = 92%. High — but the bakery is risky and illiquid. That trade-off (return vs risk) is the heart of finance.
+- Book equity after year 1 = $50,000 + $46,000 retained profit = $96,000 (assuming no distributions). This is an **accounting (book) value**, not market value. Market value — what a buyer would pay — depends on future profit prospects, risk, and liquidity, and can be higher or lower than book equity. The 92% figure is a book-return on starting equity, not a measure of what the business could be sold for.
 
 ### 4.4 Common mistakes
 

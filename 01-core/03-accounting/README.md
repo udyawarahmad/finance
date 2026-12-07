@@ -54,7 +54,7 @@ The three link together: profit flows into equity; buying assets uses cash; borr
 - **ROE** = Net income / Shareholders' equity
 - **ROA** = Net income / Total assets
 - **Current ratio** = Current assets / Current liabilities
-- **Debt-to-equity** = Total liabilities / Equity
+- **Debt-to-equity** = Total liabilities / Equity (also called liabilities-to-equity). Interest-bearing debt-to-equity uses only interest-bearing debt (loans, bonds) in the numerator — specify which convention you are using, as the two can differ materially.
 - **Free cash flow (simplified)** = Operating cash flow − Capital expenditure
 - **Depreciation:** spreads the cost of a long-lived asset over its useful life. It reduces profit but uses no cash — a key profit-vs-cash difference.
 
