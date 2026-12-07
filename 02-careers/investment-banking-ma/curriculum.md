@@ -1,75 +1,189 @@
 # Investment Banking & M&A — Curriculum
 
-> Sequenced modules building on the Core. Each module: outcomes → free video course → notes → practice → checkpoint → mini-project.
+> 12 sequenced modules building on the Core. Each module: outcomes → free video → notes → worked example → practice → checkpoint → mini-project. All video resources are Access A (fully open, no account).
 
-## Module IB-1 — Valuation Toolkit (DCF + Comps)
+## Module IB-1 — Valuation Toolkit: DCF
 
-**Outcomes:** Build a DCF from financial statements; compute trading comps (EV/EBITDA, EV/Revenue, P/E); triangulate a valuation range.
+**Outcomes:** Build a DCF from financial statements; forecast FCFF; discount at WACC; add terminal value; derive equity value.
 
-**Core free video course:**
+**Core free video course:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Watch DCF estimation and WACC sessions.
 
-- **Valuation playlist** — NYU Aswath Damodaran (YouTube)
-  - URL: https://www.youtube.com/@AswathDamodaranonValuation/playlists
-  - access: A
-  - last_verified: 2026-12-07
-  - Find the current Valuation playlist. Watch DCF estimation and relative valuation sessions.
+**Notes:** DCF = forecast FCFF → discount at WACC → add terminal value (Gordon growth or exit multiple). EV = sum of discounted FCFF + TV. Equity value = EV − net debt. Intuition: value is the cash a business can pay out, discounted for time and risk.
 
-**Notes (essentials):**
+**Worked example:** FCFF Year 1–5: $10, $12, $15, $18, $22m. WACC 10%. Terminal at 3% growth: TV = 22×1.03/(0.10−0.03) ≈ $322m. PV of FCFF ≈ $54m; PV of TV ≈ $200m; EV ≈ $254m.
 
-- DCF = forecast FCFF → discount at WACC → add terminal value (Gordon growth or exit multiple). Value = EV; equity value = EV − net debt.
-- Comps: EV = Multiple × Metric. Use EBITDA for capital-intensive firms, Revenue for early-stage, P/E only with care (earnings quality varies).
-- Triangulate: present a range (e.g. low/mid/high), never a single point. State the 3 assumptions that move value most.
+**Practice:** DCF a sample firm; show PV of FCFF vs PV of TV split. *Solution: terminal value usually dominates — state it.*
 
-**Practice:** Value a sample firm with DCF + comps; reconcile the two. *Solution: DCF gives intrinsic range; comps give market range; overlap is your defensible zone.*
+**Checkpoint — Move on when you can…** build a DCF with WACC and terminal value, and explain what drives value.
 
-**Checkpoint — Move on when you can…** build a DCF + comps valuation with sensitivity in under 3 hours, and defend your WACC and terminal growth in 2 minutes.
+**Mini-project:** 1-page DCF summary (feeds IB-C).
 
-**Mini-project:** 2-page valuation summary (feeds capstone).
+## Module IB-2 — Valuation Toolkit: Trading Comps
 
-## Module IB-2 — Merger Modelling (Accretion/Dilution)
+**Outcomes:** Select peers; compute EV/EBITDA, EV/Revenue, P/E; present median/mean/range; pick the right multiple.
 
-**Outcomes:** Build sources & uses; model accretion/dilution; analyse pro-forma leverage and returns.
+**Core free video course:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
 
-**Core free video course:**
+**Notes:** EV/EBITDA for capital-intensive or uneven-depreciation firms; EV/Revenue for early/high-growth; P/E only with care (earnings quality varies, distortive). Comps give market range, not truth. Never average across non-comparable firms.
 
-- **Corporate Finance playlist** — NYU Aswath Damodaran (YouTube)
-  - URL: https://www.youtube.com/@AswathDamodaranonValuation/playlists
-  - access: A
-  - last_verified: 2026-12-07
-  - Watch sessions on mergers, capital structure, and payout policy.
+**Worked example:** 5 peers, EV/EBITDA: 8×, 9×, 11×, 12×, 14× → median 11×, mean 10.8×. Apply median to target EBITDA $50m → EV $550m.
 
-**Notes (essentials):**
+**Practice:** Build a comps table for 5 peers; flag outliers. *Solution: outliers excluded with reason.*
 
-- Sources = uses: (debt + equity issued + cash on hand) = (purchase price + fees + refinanced debt).
-- Accretion/dilution: compare acquirer EPS standalone vs pro-forma. Accretive ≠ good — check price paid and risk.
-- Pro-forma leverage (Debt/EBITDA) and return on invested capital tell you if the deal strains the balance sheet.
+**Checkpoint — Move on when you can…** build comps and justify the chosen multiple.
 
-**Practice:** Model a $500m acquisition: 60% debt, 40% equity; compute pro-forma EPS and leverage. *Solution: interest on new debt reduces EPS; check if accretion survives higher rates.*
+**Mini-project:** Comps pack (feeds IB-C).
 
-**Checkpoint — Move on when you can…** build a sources & uses + accretion/dilution model from scratch and explain why "accretive" alone does not justify a deal.
+## Module IB-3 — Precedent Transactions
 
-**Mini-project:** 1-page merger model (feeds capstone).
+**Outcomes:** Explain precedent deals; compute premiums paid; use as valuation floor/context.
 
-## Module IB-3 — Deal Process & Materials
+**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. M&A and control premium sessions.
 
-**Outcomes:** Draft a teaser, CIM outline, and pitch-book valuation page; describe the sell-side process end-to-end.
+**Notes:** Precedents = actual prices paid for control. Include control premium (often 20–40%+). Deal context matters (synergies, distress, auctions). Precedents often set a valuation floor in hot markets.
 
-**Core free video course:**
+**Worked example:** Target trades at $40; deal done at $52 → premium 30%. Is the premium justified by synergies?
 
-- **Financial Markets (Lectures 19–20)** — Yale Open Courses, Prof. Robert Shiller
-  - URL: https://oyc.yale.edu/economics/econ-252
-  - access: A
-  - last_verified: 2026-12-07
-  - Investment banks, underwriting, and secondary markets in context.
+**Practice:** Compute premium for 3 announced deals. *Solution: premium = (deal price − pre-deal price)/pre-deal price.*
 
-**Notes (essentials):** Process: mandate → valuation → teaser → NDA → CIM → management meetings → IOIs/BOs → negotiation → signing/closing. Materials must be accurate, consistent, and client-ready — numbers must tie across every page.
+**Checkpoint — Move on when you can…** compute premiums and explain when precedents mislead.
 
-**Practice:** Write a 1-page teaser for a fictional $200m-revenue SaaS firm. *Solution: hook, scale, growth, margins, ask — no confidential detail, no hype without numbers.*
+**Mini-project:** Precedent summary (feeds IB-C).
 
-**Checkpoint — Move on when you can…** outline the full sell-side process from memory and draft a teaser that a buyer would take seriously.
+## Module IB-4 — Football Field & Triangulation
 
-**Mini-project:** Teaser + CIM outline (feeds capstone).
+**Outcomes:** Build a football-field chart; present a valuation range; state the 3 assumptions that move value most.
 
-## Module IB-4 — Capstone: Sell-Side Valuation & Merger Model
+**Core free video course:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
 
-See [projects.md](projects.md) for the full brief, dataset, rubric, and model answer. Estimated 20–40 hours.
+**Notes:** A valuation is a range, not a point. Football field overlays DCF, comps, precedents, 52-week range. Overlap = defensible zone. Sensitivity: WACC ±100 bps, terminal growth ±0.5% can swing value 20%+.
+
+**Worked example:** DCF $90–110/share; comps $85–105; precedents $95–115 → defensible zone $95–105.
+
+**Practice:** Draw a football field from your DCF/comps. *Solution: overlapping range stated.*
+
+**Checkpoint — Move on when you can…** present a range and defend the key assumptions.
+
+**Mini-project:** Football field (feeds IB-C).
+
+## Module IB-5 — Accounting for IB: Three Statements & Adjustments
+
+**Outcomes:** Link the three statements; make non-GAAP adjustments (one-offs, D&A, WC); understand EBITDA vs FCFF.
+
+**Core free video course:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+
+**Notes:** Bankers adjust reported numbers for comparability: remove one-offs, add back D&A, adjust working capital. EBITDA is a proxy, not cash — FCFF = EBIT(1−t) + D&A − capex − ΔWC.
+
+**Worked example:** EBIT $50m, tax 25%, D&A $10m, capex $15m, ΔWC $3m → FCFF = 50×0.75 + 10 − 15 − 3 = $39.5m.
+
+**Practice:** Reconcile EBITDA to FCFF for a sample company. *Solution: every adjustment sourced.*
+
+**Checkpoint — Move on when you can…** explain EBITDA vs FCFF and make standard adjustments.
+
+**Mini-project:** Adjustments note (feeds DCF).
+
+## Module IB-6 — Merger Modelling: Sources & Uses
+
+**Outcomes:** Build sources & uses; balance the model; compute transaction fees and financing effects.
+
+**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+
+**Notes:** Sources = uses: (debt + equity + cash) = (purchase price + fees + refinanced debt). Fees (advisory, financing, legal) are real costs — include them. Balance the model before accretion/dilution.
+
+**Worked example:** Purchase $500m, fees $25m → uses $525m. Sources: debt $300m, equity $225m → $525m. Balanced.
+
+**Practice:** Build sources & uses for a $400m deal at 60% debt. *Solution: sources = uses.*
+
+**Checkpoint — Move on when you can…** balance sources & uses and list fee categories.
+
+**Mini-project:** Sources & uses model (feeds IB-C).
+
+## Module IB-7 — Merger Modelling: Accretion/Dilution
+
+**Outcomes:** Compute pro-forma EPS; assess accretion/dilution; explain why accretive ≠ good.
+
+**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+
+**Notes:** Accretion/dilution = pro-forma EPS vs acquirer standalone EPS. Driven by P/E of acquirer vs target, financing mix, synergies. An accretive deal can destroy value if overpaid; a dilutive deal can create value.
+
+**Worked example:** Acquirer EPS $2.00, P/E 20×. Target earnings $10m, P/E 15×, bought at 15× → $150m. Financed with debt at 6% → interest cost. Compute pro-forma EPS.
+
+**Practice:** Model accretion/dilution at 3 financing mixes. *Solution: all-cash vs all-debt vs 50/50.*
+
+**Checkpoint — Move on when you can…** build accretion/dilution and critique it.
+
+**Mini-project:** Accretion/dilution model (feeds IB-C).
+
+## Module IB-8 — Leveraged Buyout (LBO) Basics
+
+**Outcomes:** Build a simple LBO; compute entry EV, debt paydown, exit equity, IRR/MOIC.
+
+**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Leverage sessions.
+
+**Notes:** LBO = acquire with mostly debt, pay down debt, exit. Returns from: EBITDA growth, deleveraging, multiple expansion. Stress the downside — leverage amplifies losses.
+
+**Worked example:** Entry EV $500m (10× $50m EBITDA). Debt $300m, equity $200m. Exit $600m EV after 5 years, debt paid to $150m → equity $450m. MOIC 2.25×.
+
+**Practice:** LBO with base/downside (EBITDA −20%). *Solution: IRR both cases.*
+
+**Checkpoint — Move on when you can…** build an LBO and decompose returns.
+
+**Mini-project:** LBO model (standalone + feeds PE track context).
+
+## Module IB-9 — Deal Process & Transaction Documents
+
+**Outcomes:** Describe sell-side/buy-side process; outline teaser, CIM, LOI, SPA; explain exclusivity and break fees.
+
+**Core free video course:** Financial Markets (Lectures 19–20) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Investment banking and underwriting.
+
+**Notes:** Sell-side: mandate → valuation → teaser → NDA → CIM → management meetings → IOIs/BOs → SPA → signing/closing. Documents must tie — numbers consistent across teaser, CIM, model. Exclusivity and break fees protect process integrity.
+
+**Worked example:** Teaser: $200m-revenue SaaS, growth 40%, EBITDA margin 25%, asking range. No confidential detail, no hype without numbers.
+
+**Practice:** Write a 1-page teaser. *Solution: hook, scale, growth, margins, ask.*
+
+**Checkpoint — Move on when you can…** outline both processes end-to-end.
+
+**Mini-project:** Teaser + process map (feeds IB-C).
+
+## Module IB-10 — Pitch Books & Client Materials
+
+**Outcomes:** Build a pitch-book valuation page; structure a pitch; present with caveats.
+
+**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+
+**Notes:** Pitch = context → problem → solution → credentials → next step. Valuation page must show methodology, assumptions, range, and caveats. Clients buy judgement, not spreadsheets.
+
+**Worked example:** Pitch page: football field, key assumptions, "why us," recommended range $95–105/share.
+
+**Practice:** Draft a 3-page pitch (context, valuation, recommendation). *Solution: caveats included.*
+
+**Checkpoint — Move on when you can…** pitch a valuation with caveats in 5 minutes.
+
+**Mini-project:** Pitch page (feeds IB-C).
+
+## Module IB-11 — Negotiation & Deal Terms
+
+**Outcomes:** Explain price vs structure; earnouts, locked-box vs completion accounts, MAC clauses.
+
+**Core free video course:** Financial Markets (Lectures 19–20) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07.
+
+**Notes:** Price is not everything: structure (cash vs stock), earnouts (bridge valuation gaps), locked-box vs completion accounts (working capital mechanics), MAC (material adverse change) protection. Align incentives.
+
+**Worked example:** Earnout: $100m upfront + $20m if next-year EBITDA > $30m. Aligns seller to post-close performance.
+
+**Practice:** Structure a deal with an earnout. *Solution: triggers, measurement, payment.*
+
+**Checkpoint — Move on when you can…** explain three deal terms and when to use each.
+
+**Mini-project:** Deal-term note (feeds IB-C).
+
+## Module IB-12 — Capstones
+
+**Outcomes:** Deliver the sell-side valuation + merger model capstone; defend under questioning.
+
+**Core free video course:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+
+**Checkpoint — Move on when you can…** defend valuation range, merger model, and recommendation.
+
+**Mini-project:** Capstone IB-C (see projects.md).

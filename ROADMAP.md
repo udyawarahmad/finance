@@ -1,61 +1,46 @@
 # Roadmap
 
-> Where this curriculum is going, what V1 covers, and how new tracks get added. Updated as milestones ship.
+> All 14 tracks are now built. This roadmap tracks maintenance and future depth, not missing tracks.
 
-## V1 — Now (this release)
+## Complete (this release)
 
-**Goal:** a complete, end-to-end path from zero to portfolio-ready for three pilot careers.
-
-- [x] Foundation: README, ROADMAP, CONTRIBUTING, free-resource policy, module template, link-check workflow
+- [x] Foundation: README, ROADMAP, CONTRIBUTING, free-resource policy, module template, link/content checks
 - [x] `00-start-here/` — how to use, math diagnostic, Excel/Python setup, learning method
-- [x] `01-core/` — all 7 modules with substantive starter content:
-  1. Financial Orientation
-  2. Math & Statistics
-  3. Accounting
-  4. Economics
-  5. Corporate Finance
-  6. Markets & Instruments
-  7. Excel, Python & SQL
-- [x] Three pilot tracks, end-to-end (curriculum, projects, interview prep, resources):
-  - Investment Banking & M&A
-  - Corporate Finance & FP&A
-  - Equity Research & Asset Management
-- [x] Capstone datasets, rubrics, and model answers for all three tracks
-- [x] `03-certifications/`, `04-projects/`, `05-resources/`, `06-career-guide/`
-- [x] Automated broken-link and content checks (`tools/` + `.github/workflows/`)
+- [x] `01-core/` — all 7 modules with substantive lessons, worked examples, exercises + solutions
+- [x] **All 14 career tracks**, each with 8–12 modules, 3 capstones, interview prep, and verified resources:
+  1. Investment Banking & M&A
+  2. Corporate Finance & FP&A
+  3. Accounting, Audit & Controllership
+  4. Equity Research & Asset Management
+  5. Sales, Trading & Capital Markets
+  6. Private Equity & Venture Capital
+  7. Quantitative Finance
+  8. Financial Risk Management
+  9. Financial Planning & Wealth Management
+  10. Commercial Banking & Credit Analysis
+  11. FinTech, Blockchain & Digital Assets
+  12. Real Estate Finance
+  13. Actuarial Science & Insurance
+  14. ESG & Sustainable Finance
+- [x] Certification maps: CFA, FRM, CFP, CPA/CA/ACCA/CMA, actuarial (SOA/CAS), CAIA, ESG
+- [x] Cross-track capstone library with rubrics (`04-projects/`)
+- [x] Glossary, formula reference, dataset guide (`05-resources/`)
+- [x] Career guide (`06-career-guide/`)
 
-**V1 success criteria:** a learner can go from the diagnostic to a finished capstone using only free resources, with every video link verified and every module checkpointed.
+## Maintenance (ongoing)
 
-## V1.1 — Next (planned)
+- Re-verify all external links every 6 months; CI re-checks weekly.
+- Update Damodaran/FRED dataset vintages in capstones annually.
+- Fix broken links within 2 weeks of detection (see CONTRIBUTING).
 
-- Expand each Core module with additional worked examples and a second problem set.
-- Add per-module self-check quizzes (Markdown + optional auto-grader).
-- Add 2–3 more free datasets (FRED, Yahoo Finance via `yfinance`, Damodaran archives) with reproducible notebooks.
-- Improve accessibility: transcripts guidance, alt-text conventions, reading-level checks.
+## Future depth (candidate enhancements)
 
-## V2 — Expansion (candidate tracks)
-
-Structure is ready for more tracks. Candidates, in priority order:
-
-1. **Risk Management & Treasury**
-2. **Quantitative Finance (foundations)**
-3. **Private Equity & Venture Capital**
-4. **Wealth Management & Financial Planning**
-5. **Commercial Banking & Credit**
-6. **Fintech & Digital Assets** (with careful free-resource vetting)
-
-Each new track must ship with: `README.md`, `curriculum.md`, `projects.md`, `interview-prep.md`, `resources.md`, a capstone with dataset + rubric + model answer, and verified free resources only.
-
-## How to propose a track or module
-
-1. Open an issue describing the career, target roles, and the free university backbone you would use.
-2. Draft the five track files following the [module template](05-resources/module-template.md).
-3. Submit a PR. Maintainers check: free-resource compliance, verified URLs, checkpoint quality, and capstone feasibility.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full workflow.
+- Per-module auto-graded quizzes (Markdown + optional grader).
+- Additional reproducible notebooks (FRED, yfinance) per track.
+- Accessibility pass: transcripts guidance, alt-text conventions.
 
 ## Non-goals
 
 - No accredited degrees, no job guarantees, no paid partnerships.
-- No link dumps: every resource must be embedded in original explanations, exercises, and projects.
+- No link dumps: every resource is embedded in original explanations, exercises, and projects.
 - No paywalled, trial, or preview-only content — ever.

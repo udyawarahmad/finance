@@ -1,35 +1,39 @@
 # 02 — Careers
 
-> Choose ONE pilot track in V1. All three build on the same Core; they differ in what you do with it.
+> Choose ONE track. All 14 build on the same Core; each has 8–12 modules and 3 capstones.
 
-## The three pilot tracks
+## The 14 tracks
 
-| Track | Folder | One-line summary | Capstone |
+| # | Track | Folder | Capstones (3 each) |
 |---|---|---|---|
-| **Investment Banking & M&A** | [investment-banking-ma](investment-banking-ma/README.md) | Value companies, model deals, advise on mergers and sales | Sell-side valuation + merger model for a listed target |
-| **Corporate Finance & FP&A** | [corporate-finance-fpa](corporate-finance-fpa/README.md) | Run budgets, forecasts, and investment decisions inside a firm | Annual plan + investment case for a business unit |
-| **Equity Research & Asset Management** | [equity-research-asset-management](equity-research-asset-management/README.md) | Analyse listed companies and build investment theses | Initiation report + portfolio recommendation |
+| 1 | Investment Banking & M&A | [investment-banking-ma](investment-banking-ma/README.md) | Valuation pack · Merger model · Sell-side deal |
+| 2 | Corporate Finance & FP&A | [corporate-finance-fpa](corporate-finance-fpa/README.md) | Budget · Investment case · Annual plan |
+| 3 | Accounting, Audit & Controllership | [accounting-audit-controllership](accounting-audit-controllership/README.md) | 3-statement close · Audit file · Controllership pack |
+| 4 | Equity Research & Asset Mgmt | [equity-research-asset-management](equity-research-asset-management/README.md) | Earnings model · Valuation · Initiation report |
+| 5 | Sales, Trading & Capital Markets | [sales-trading-capital-markets](sales-trading-capital-markets/README.md) | Market brief · Trade blotter · Client pitch |
+| 6 | Private Equity & Venture Capital | [private-equity-venture-capital](private-equity-venture-capital/README.md) | LBO model · VC term sheet · Portfolio review |
+| 7 | Quantitative Finance | [quantitative-finance](quantitative-finance/README.md) | Backtest · Pricing model · Risk engine |
+| 8 | Financial Risk Management | [financial-risk-management](financial-risk-management/README.md) | Risk register · VaR/stress · Risk report |
+| 9 | Financial Planning & Wealth Mgmt | [financial-planning-wealth-management](financial-planning-wealth-management/README.md) | Plan · Retirement case · Review |
+| 10 | Commercial Banking & Credit | [commercial-banking-credit](commercial-banking-credit/README.md) | Credit memo · Portfolio review · Workout case |
+| 11 | FinTech, Blockchain & Digital Assets | [fintech-blockchain-digital-assets](fintech-blockchain-digital-assets/README.md) | Payments case · Token analysis · Product spec |
+| 12 | Real Estate Finance | [real-estate-finance](real-estate-finance/README.md) | Valuation · Development appraisal · Mortgage case |
+| 13 | Actuarial Science & Insurance | [actuarial-insurance](actuarial-insurance/README.md) | Pricing · Reserving · Risk report |
+| 14 | ESG & Sustainable Finance | [esg-sustainable-finance](esg-sustainable-finance/README.md) | ESG assessment · Transition plan · Impact report |
 
 ## How to choose
 
-Ask yourself:
+- **Deals & deadlines?** → IB/M&A (1) or PE/VC (6).
+- **Inside a company?** → FP&A (2), Accounting (3), or Risk (8).
+- **Investing & markets?** → ER/AM (4), Trading (5), or Quant (7).
+- **Clients & planning?** → Wealth (9) or Banking (10).
+- **Tech & new money?** → FinTech (11).
+- **Property?** → Real Estate (12).
+- **Probability & insurance?** → Actuarial (13).
+- **Sustainability?** → ESG (14).
 
-- **Do you like deals, deadlines, and client problem-solving?** → Investment Banking & M&A.
-- **Do you like running a business from inside, partnering with operators?** → Corporate Finance & FP&A.
-- **Do you like markets, investing, and writing theses?** → Equity Research & Asset Management.
-
-If unsure, read the three track READMEs and pick the capstone that excites you most. You can switch after Core 05 — the Core transfers fully.
+If unsure, read the track READMEs and pick the capstone that excites you most. You can switch after Core 05 — the Core transfers fully.
 
 ## Track file standard
 
-Every track contains:
-
-- `README.md` — what the career is, day-to-day, skills, and how to use the track.
-- `curriculum.md` — sequenced modules building on the Core.
-- `projects.md` — portfolio projects (including the capstone) with datasets and rubrics.
-- `interview-prep.md` — technical questions, case prompts, and how to talk about your work.
-- `resources.md` — verified free resources with access + last_verified.
-
-## Adding a track (V2)
-
-See [ROADMAP.md](../ROADMAP.md) and [CONTRIBUTING.md](../CONTRIBUTING.md). New tracks must follow the same 5-file standard and free-resource policy.
+Every track: `README.md`, `curriculum.md` (8–12 modules), `projects.md` (3 capstones + rubrics), `interview-prep.md`, `resources.md` (verified free only).
