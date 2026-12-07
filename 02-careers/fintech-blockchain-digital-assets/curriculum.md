@@ -6,7 +6,11 @@
 
 **Outcomes:** Map payments, lending, insurtech, wealthtech; explain business models.
 
-**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OCW, Prof. Gary Gensler: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/ · access: A · last_verified: 2026-12-07.
+**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Class 1: Intro & Key Technological Trends from the index.
 
 **Notes:** FinTech = technology + finance. Models: B2C (neobanks, wallets), B2B (APIs, infrastructure), B2B2C (embedded). Revenue: transaction fees, subscriptions, spreads, data.
 
@@ -22,7 +26,11 @@
 
 **Outcomes:** Explain card rails, real-time payments, stablecoins, CBDCs.
 
-**Video:** Blockchain and Money (15.S12) — MIT OCW, Prof. Gary Gensler: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/ · access: A · last_verified: 2026-12-07. Money and payments sessions.
+**Video:** Blockchain and Money (15.S12) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Session 1: Introduction and Session 2: Money, Ledgers, and Bitcoin from the index.
 
 **Notes:** Money = medium of exchange, store of value, unit of account. Payments rails move value. Stablecoins peg to fiat; CBDCs are central bank digital money.
 
@@ -38,7 +46,11 @@
 
 **Outcomes:** Explain alt-data scoring, BNPL, P2P, and underwriting tech.
 
-**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OCW: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/ · access: A · last_verified: 2026-12-07. Lending sessions.
+**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Class 7: Credit & Lending from the index.
 
 **Notes:** Alt-data improves reach but introduces bias risk. BNPL = short-term, interest-free (often merchant-funded). Underwriting tech = faster decisions, need fair lending.
 
@@ -54,7 +66,11 @@
 
 **Outcomes:** Explain blocks, hashing, consensus, wallets, keys.
 
-**Video:** Blockchain and Money (15.S12) — MIT OCW: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/ · access: A · last_verified: 2026-12-07. Blockchain basics sessions.
+**Video:** Blockchain and Money (15.S12) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Session 3: Blockchain Basics & Cryptography from the index.
 
 **Notes:** Blockchain = append-only ledger. Hashing links blocks. Consensus agrees state without a central party. Wallets hold keys, not coins. Private key = control.
 
@@ -70,7 +86,11 @@
 
 **Outcomes:** Explain Bitcoin, mining, halvings, tokens vs coins, valuation challenges.
 
-**Video:** Blockchain and Money (15.S12) — MIT OCW: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/ · access: A · last_verified: 2026-12-07. Bitcoin sessions.
+**Video:** Blockchain and Money (15.S12) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Session 2: Money, Ledgers, and Bitcoin from the index.
 
 **Notes:** Bitcoin = scarce digital money via proof-of-work. Coins = native to chain; tokens = built on chains. Valuation is contested — no cash flows, network effects debated.
 
@@ -86,7 +106,11 @@
 
 **Outcomes:** Explain smart contracts, DEXs, AMMs, lending protocols, risks.
 
-**Video:** Blockchain and Money (15.S12) — MIT OCW: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/ · access: A · last_verified: 2026-12-07. Smart contracts/DeFi sessions.
+**Video:** Blockchain and Money (15.S12) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Session 6: Smart Contracts and DApps from the index.
 
 **Notes:** Smart contracts = code executing on-chain. DeFi = finance without intermediaries. Risks: code bugs, oracle failure, regulatory, irreversible transactions.
 
@@ -102,7 +126,11 @@
 
 **Outcomes:** Explain KYC/AML, licensing, and how regulation shapes FinTech.
 
-**Video:** Blockchain and Money (15.S12) — MIT OCW: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/ · access: A · last_verified: 2026-12-07. Policy/regulation sessions.
+**Video:** Blockchain and Money (15.S12) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Session 8: Public Policy from the index.
 
 **Notes:** FinTech is regulated finance. KYC = know your customer; AML = anti-money laundering. Licensing varies by jurisdiction. Compliance is a product feature, not an afterthought.
 
@@ -118,7 +146,11 @@
 
 **Outcomes:** Explain APIs, open banking, data sharing, and consent.
 
-**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OCW: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/ · access: A · last_verified: 2026-12-07. Data/API sessions.
+**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Class 4: Open APIs & Marketing Channels from the index.
 
 **Notes:** APIs let systems talk. Open banking mandates data sharing with consent. Consent, security, and audit trails matter.
 
@@ -134,7 +166,11 @@
 
 **Outcomes:** Evaluate claims; assess security/privacy; avoid hype.
 
-**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OCW: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/ · access: A · last_verified: 2026-12-07.
+**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Class 12: Conclusion from the index.
 
 **Notes:** Hype = promise without product. Assess: real users, revenue, security audits, regulation, team. Ethics: financial inclusion vs exclusion, bias, environmental cost of proof-of-work.
 
@@ -150,7 +186,11 @@
 
 **Outcomes:** Deliver product analysis, technical assessment, and compliance plan.
 
-**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OCW: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/ · access: A · last_verified: 2026-12-07.
+**Video:** FinTech: Shaping the Financial World (15.S08) — MIT OpenCourseWare, Prof. Gary Gensler, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Class 12: Conclusion from the index.
 
 **Checkpoint — Move on when you can…** defend all three capstones.
 

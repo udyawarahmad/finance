@@ -6,7 +6,14 @@
 
 **Outcomes:** Explain exchanges, OTC, brokers, dealers, market makers; primary vs secondary.
 
-**Video:** Financial Markets (Lectures 19–21) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07.
+**Video:** Financial Markets — Lecture 19: Brokerage, ECNs, etc. — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-19
+  - access: A
+  - last_verified: 2026-12-07
+**Video:** Financial Markets — Lecture 20: Guest Lecture by Stephen Schwarzman — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-20
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Exchanges centralise; OTC is bilateral. Market makers quote bid/ask and earn the spread for providing liquidity. Primary = new issuance; secondary = resale.
 
@@ -22,7 +29,10 @@
 
 **Outcomes:** Price bonds; interpret yield curve; explain credit spreads.
 
-**Video:** Finance Theory I (15.401) — MIT OCW, Prof. Andrew Lo: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07. Fixed-Income sessions.
+**Video:** Finance Theory I (15.401) — Part I of Fixed-Income Securities — MIT OpenCourseWare, Prof. Andrew Lo
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-i-of-fixed-income-securities/
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Price = PV of cash flows at yield. Curve shape reflects expectations + term premium. Spread = yield over risk-free; wider = more risk/illiquidity.
 
@@ -38,7 +48,10 @@
 
 **Outcomes:** Read earnings, multiples, and flow; distinguish price from value.
 
-**Video:** Financial Markets (Lecture 9) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07.
+**Video:** Financial Markets — Lecture 9: Corporate Stocks — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-9
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Price = expectations + flow + positioning. Multiples summarise expectations. Flow (buying/selling pressure) moves prices short-term.
 
@@ -54,7 +67,10 @@
 
 **Outcomes:** Explain payoffs, margin, and hedging; compute option payoffs.
 
-**Video:** Finance Theory I (15.401) — MIT OCW, Prof. Andrew Lo: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07. Options sessions.
+**Video:** Finance Theory I (15.401) — Part I of Options — MIT OpenCourseWare, Prof. Andrew Lo
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-ii-of-forward-and-futures-contracts-1/
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Forwards = obligation; futures = standardised + margin; options = right, not obligation. Hedging transfers risk; speculation takes it.
 
@@ -70,7 +86,10 @@
 
 **Outcomes:** Segment clients; match products to needs; pitch with compliance.
 
-**Video:** Financial Markets (Lecture 20) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Professional money managers.
+**Video:** Financial Markets — Lecture 20: Guest Lecture by Stephen Schwarzman — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-20
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Sales = understand need → match product → execute → follow up. Suitability and disclosure are non-negotiable. Good salespeople reduce client risk, not increase it.
 
@@ -86,7 +105,10 @@
 
 **Outcomes:** Explain order types; manage inventory; measure slippage.
 
-**Video:** Financial Markets (Lecture 21) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Exchanges, brokers, dealers.
+**Video:** Financial Markets — Lecture 21: Forwards and Futures — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-21
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Market vs limit orders trade speed vs price. Market makers manage inventory risk; adverse selection is the cost. Slippage = executed vs arrival price.
 
@@ -102,7 +124,10 @@
 
 **Outcomes:** Describe IPO process; explain bookbuilding and pricing.
 
-**Video:** Financial Markets (Lecture 19) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Investment banks.
+**Video:** Financial Markets — Lecture 19: Brokerage, ECNs, etc. — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-19
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Issuer hires bankers → prospectus → roadshow → bookbuild → price → list. Underpricing transfers value to investors but aids aftermarket. Disclosure is the product.
 
@@ -118,7 +143,11 @@
 
 **Outcomes:** Explain VaR, stress, and position limits; escalate breaches.
 
-**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ · access: A · last_verified: 2026-12-07. VaR lecture.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lecture 7: Value At Risk (VAR) Models from the index.
 
 **Notes:** VaR = max loss at confidence over horizon. Limits cap inventory, delta, and loss. Breaches escalate immediately — no exceptions.
 
@@ -134,7 +163,14 @@
 
 **Outcomes:** Write a 1-page morning brief; present a view with risks.
 
-**Video:** Financial Markets (Lectures 1–2) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Risk and crises.
+**Video:** Financial Markets — Lecture 1: Introduction and What this Course Will Do for You — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-1
+  - access: A
+  - last_verified: 2026-12-07
+**Video:** Financial Markets — Lecture 2: The Universal Principle of Risk Management: Pooling and the Hedging of Risks — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-2
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Brief = what moved, why, what next, what to watch. Views must include what would prove them wrong.
 
@@ -150,7 +186,10 @@
 
 **Outcomes:** Deliver market brief, trade blotter with risk, and client pitch.
 
-**Video:** Finance Theory I (15.401) — MIT OCW, Prof. Andrew Lo: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
 
 **Checkpoint — Move on when you can…** defend your brief, blotter, and pitch under questioning.
 

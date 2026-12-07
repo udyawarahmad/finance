@@ -22,11 +22,18 @@ By the end of this module you can:
 
 **Primary course:**
 
-- **Financial Markets** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
-  - URL: https://oyc.yale.edu/economics/econ-252
+- **Financial Markets — Lecture 2: The Universal Principle of Risk Management: Pooling and the Hedging of Risks** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-2
   - access: A
   - last_verified: 2026-12-07
-  - Watch Lectures 2 (Risk and Financial Crises), 8 (Debt/Leverage), 18 (Monetary Policy) for this module.
+- **Financial Markets — Lecture 10: Debt Markets: Term Structure** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-10
+  - access: A
+  - last_verified: 2026-12-07
+- **Financial Markets — Lecture 16: The Evolution and Perfection of Monetary Policy** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-16
+  - access: A
+  - last_verified: 2026-12-07
 
 **Supplementary (foundations):**
 

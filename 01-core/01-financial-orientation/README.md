@@ -22,19 +22,38 @@ By the end of this module you can:
 
 **Primary course:**
 
-- **Financial Markets** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
-  - URL: https://oyc.yale.edu/economics/econ-252
+- **Financial Markets — Lecture 1: Introduction and What this Course Will Do for You** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-1
   - access: A
   - last_verified: 2026-12-07
-  - Watch Lectures 1–4 and 19–20 for this module (introduction, risk, institutions, investment banks). The full course is revisited in Core 06.
+- **Financial Markets — Lecture 2: The Universal Principle of Risk Management: Pooling and the Hedging of Risks** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-2
+  - access: A
+  - last_verified: 2026-12-07
+- **Financial Markets — Lecture 3: Technology and Invention in Finance** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-3
+  - access: A
+  - last_verified: 2026-12-07
+- **Financial Markets — Lecture 4: Portfolio Diversification and Supporting Financial Institutions (CAPM Model)** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-4
+  - access: A
+  - last_verified: 2026-12-07
+- **Financial Markets — Lecture 19: Brokerage, ECNs, etc.** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-19
+  - access: A
+  - last_verified: 2026-12-07
+- **Financial Markets — Lecture 20: Guest Lecture by Stephen Schwarzman** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-20
+  - access: A
+  - last_verified: 2026-12-07
 
 **Supplementary:**
 
-- **Finance Theory I (15.401)** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
-  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/
+- **Finance Theory I (15.401) — Introduction and Course Overview** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/introduction-and-course-overview/
   - access: A
   - last_verified: 2026-12-07
-  - Watch "Introduction and Course Overview" only for now; the rest anchors Core 05–06.
+  - Watch this session only for now; the rest anchors Core 05–06.
 
 ## 4. Original notes
 

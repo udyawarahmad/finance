@@ -22,11 +22,30 @@ By the end of this module you can:
 
 **Primary course:**
 
-- **Topics in Mathematics with Applications in Finance (18.S096)** — MIT OpenCourseWare, Dr. Peter Kempthorne et al. (Undergraduate)
-  - URL: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/
+- **18.S096 — Lecture 2: Linear Algebra** — MIT OpenCourseWare
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/video-lectures/lecture-2-linear-algebra/
   - access: A
   - last_verified: 2026-12-07
-  - Watch Lectures 2 (Linear Algebra), 3 (Probability), 6 (Regression), 7 (VaR), 8 (Time Series), 9 (Volatility). Skip stochastic calculus for now.
+- **18.S096 — Lecture 3: Probability Theory** — MIT OpenCourseWare
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/video-lectures/lecture-3-probability-theory/
+  - access: A
+  - last_verified: 2026-12-07
+- **18.S096 — Lecture 6: Regression Analysis** — MIT OpenCourseWare
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/video-lectures/lecture-6-regression-analysis/
+  - access: A
+  - last_verified: 2026-12-07
+- **18.S096 — Lecture 7: Value At Risk (VAR) Models** — MIT OpenCourseWare
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/video-lectures/lecture-7-value-at-risk-var-models/
+  - access: A
+  - last_verified: 2026-12-07
+- **18.S096 — Lecture 8: Time Series Analysis I** — MIT OpenCourseWare
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/video-lectures/lecture-8-time-series-analysis-i/
+  - access: A
+  - last_verified: 2026-12-07
+- **18.S096 — Lecture 9: Volatility Modeling** — MIT OpenCourseWare
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/video-lectures/lecture-9-volatility-modeling/
+  - access: A
+  - last_verified: 2026-12-07
 
 **Supplementary (foundations):**
 
@@ -36,11 +55,11 @@ By the end of this module you can:
   - last_verified: 2026-12-07
   - Use for descriptive statistics, probability rules, and confidence intervals if needed.
 
-- **Statistics 101 playlist** — NYU Aswath Damodaran (YouTube)
-  - URL: https://www.youtube.com/@AswathDamodaranonValuation/playlists
+- **Topics in Mathematics with Applications in Finance (18.S096)** — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
   - access: A
   - last_verified: 2026-12-07
-  - Find the "Statistics 101" playlist on the channel playlists page. Damodaran's finance-flavoured intuition is ideal for this module.
+  - Watch Lectures 2 (Linear Algebra) and 3 (Probability Theory) from the index.
 
 ## 4. Original notes
 

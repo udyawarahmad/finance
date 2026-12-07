@@ -6,7 +6,11 @@
 
 **Outcomes:** Explain fund structure (GP/LP, fees, carry); distinguish PE vs VC.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Capital structure and payout context.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Fund = committed capital, management fee (~2%), carried interest (~20% over hurdle). PE = control + leverage + improvement. VC = minority + growth + power-law returns.
 
@@ -22,7 +26,10 @@
 
 **Outcomes:** Define investment criteria; screen targets; prioritise pipeline.
 
-**Video:** Financial Markets (Lecture 19) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Investment banks and deal context.
+**Video:** Financial Markets — Lecture 19: Brokerage, ECNs, etc. — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-19
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Criteria: size, growth, margins, moat, management, exit path. Screening = fast kill of most deals. Pipeline discipline beats deal fever.
 
@@ -38,7 +45,11 @@
 
 **Outcomes:** Normalise EBITDA; assess quality of earnings; flag red flags.
 
-**Video:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Video:** AccountingWorkbook — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch statement walkthroughs and ratio-analysis sessions..
 
 **Notes:** Adjusted EBITDA = reported + one-offs − non-recurring. Quality checks: cash conversion, receivables, capitalisation, related parties. Red flags: rising receivables, inventory build, aggressive revenue.
 
@@ -54,7 +65,11 @@
 
 **Outcomes:** Build sources & uses; model debt paydown; compute IRR/MOIC.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Leverage and capital structure.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Entry EV = multiple × EBITDA. Sources = debt + equity. Returns from: multiple expansion, deleveraging, EBITDA growth. MOIC = distributions/invested; IRR annualises.
 
@@ -70,7 +85,10 @@
 
 **Outcomes:** Explain valuation, dilution, liquidation preference, pro-rata; stage investments.
 
-**Video:** Financial Markets (Lecture 3) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Technology and invention in finance.
+**Video:** Financial Markets — Lecture 3: Technology and Invention in Finance — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-3
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Pre-money + investment = post-money. Ownership = investment/post-money. Liquidation preference = downside protection. Staging = invest in tranches as milestones hit.
 
@@ -86,7 +104,11 @@
 
 **Outcomes:** Value private firms (DCF, comps, VC method); handle illiquidity.
 
-**Video:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** Private = less data, more judgement. VC method: exit value / target return = required ownership. Illiquidity discount reflects exit risk.
 
@@ -102,7 +124,11 @@
 
 **Outcomes:** Design value-creation plans; monitor KPIs; manage follow-ons.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** Value levers: revenue growth, margin, multiple, deleveraging. KPIs per company; board cadence; follow-on discipline (good money after bad is still bad).
 
@@ -118,7 +144,10 @@
 
 **Outcomes:** Compare exit routes (trade sale, secondary, IPO); compute fund returns.
 
-**Video:** Financial Markets (Lecture 19) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07.
+**Video:** Financial Markets — Lecture 19: Brokerage, ECNs, etc. — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-19
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Exit choice = price vs certainty vs timing. Fund IRR/MOIC depend on timing and reserves. DPI (distributions to paid-in) is what LPs feel.
 
@@ -134,7 +163,10 @@
 
 **Outcomes:** Assess leverage, concentration, and governance risks; act ethically.
 
-**Video:** Financial Markets (Lecture 12) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Misbehaviour, crises, regulation.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Leverage amplifies both ways. Concentration (one bet) kills funds. Governance: board rights, information, alignment. Ethics: disclose conflicts; do not mislead founders/LPs.
 
@@ -150,7 +182,11 @@
 
 **Outcomes:** Deliver LBO, VC term sheet, and portfolio review.
 
-**Video:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Checkpoint — Move on when you can…** defend all three capstones under questioning.
 

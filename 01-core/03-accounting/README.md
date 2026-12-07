@@ -22,19 +22,19 @@ By the end of this module you can:
 
 **Primary course:**
 
-- **Accounting 101 playlist** — NYU Aswath Damodaran (YouTube)
-  - URL: https://www.youtube.com/@AswathDamodaranonValuation/playlists
+- **AccountingWorkbook** — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
   - access: A
   - last_verified: 2026-12-07
-  - Find the "Accounting 101 (taught by a non-accountant)" playlist on the channel playlists page. Damodaran teaches accounting *for valuation* — exactly the lens you need.
+  - Watch statement walkthroughs, journal entries, and ratio-analysis sessions.
 
 **Supplementary:**
 
-- **Corporate Finance playlist** — NYU Aswath Damodaran (YouTube)
-  - URL: https://www.youtube.com/@AswathDamodaranonValuation/playlists
+- **Finance Theory I (15.401)** — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
   - access: A
   - last_verified: 2026-12-07
-  - Watch the early sessions on financial statements as needed.
+  - Watch sessions on financial statements and corporate finance concepts.
 
 ## 4. Original notes
 

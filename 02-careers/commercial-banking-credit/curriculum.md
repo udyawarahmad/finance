@@ -6,7 +6,10 @@
 
 **Outcomes:** Explain deposits, loans, spreads, and capital; describe the lending process.
 
-**Video:** Financial Markets (Lecture 13) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Banking.
+**Video:** Financial Markets — Lecture 13: Banking: Successes and Failures — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-13
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Banks earn the spread (loan rate − deposit rate) for credit/liquidity/maturity transformation. Lending process: screen → analyse → structure → approve → monitor.
 
@@ -22,7 +25,11 @@
 
 **Outcomes:** Spread statements; compute leverage/liquidity/coverage ratios; trend them.
 
-**Video:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Video:** AccountingWorkbook — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch statement walkthroughs and ratio-analysis sessions..
 
 **Notes:** Spreading = standardised statements for comparison. Key ratios: D/E, current ratio, interest cover (EBIT/interest), debt service cover. Trends beat snapshots.
 
@@ -54,7 +61,10 @@
 
 **Outcomes:** Assess management, market, and industry risk; score borrowers.
 
-**Video:** Financial Markets (Lecture 9) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Corporate stocks.
+**Video:** Financial Markets — Lecture 9: Corporate Stocks — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-9
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** 5Cs: character, capacity, capital, collateral, conditions. Industry: growth, cyclicality, competition, regulation. Management quality is a credit factor.
 
@@ -70,7 +80,11 @@
 
 **Outcomes:** Choose tenor, amortisation, covenants, security; price risk.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Capital structure.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Structure matches risk: tenor to cash cycle, amortisation to cash flow, covenants as early warnings, security as last resort. Pricing = funding + capital + expected loss + margin.
 
@@ -86,7 +100,11 @@
 
 **Outcomes:** Write a credit memo (request, analysis, structure, recommendation).
 
-**Video:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Video:** AccountingWorkbook — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch statement walkthroughs and ratio-analysis sessions..
 
 **Notes:** Memo = executive summary → borrower → industry → financials → structure → risks/mitigants → recommendation. Approvers want the decision and the downside.
 
@@ -102,7 +120,10 @@
 
 **Outcomes:** Monitor portfolios; set limits; manage concentrations.
 
-**Video:** Financial Markets (Lecture 13) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Banking.
+**Video:** Financial Markets — Lecture 13: Banking: Successes and Failures — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-13
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Portfolio risk = sum of single-name risks + concentration. Limits by sector, name, rating. Watchlists for deteriorating credits.
 
@@ -134,7 +155,10 @@
 
 **Outcomes:** Diagnose distress; design workout plans; estimate recoveries.
 
-**Video:** Financial Markets (Lecture 8) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Debt theory and leverage cycles.
+**Video:** Financial Markets — Lecture 8: Human Foibles, Fraud, Manipulation, and Regulation — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-8
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Workout = maximise recovery: forbearance, restructure, or exit. Distinguish illiquidity (temporary) from insolvency (structural). Document everything.
 
@@ -150,7 +174,10 @@
 
 **Outcomes:** Deliver credit memo, portfolio review, and workout case.
 
-**Video:** Financial Markets (Lecture 13) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07.
+**Video:** Financial Markets — Lecture 13: Banking: Successes and Failures — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-13
+  - access: A
+  - last_verified: 2026-12-07
 
 **Checkpoint — Move on when you can…** defend all three capstones.
 

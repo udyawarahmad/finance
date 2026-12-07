@@ -6,7 +6,11 @@
 
 **Outcomes:** Record transactions with debits/credits; explain the chart of accounts; post and balance journals.
 
-**Video:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Watch early sessions on statements.
+**Video:** AccountingWorkbook — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch statement walkthroughs and ratio-analysis sessions.
 
 **Notes:** Every transaction has two sides: debit = increase asset/expense (or decrease liability/equity/revenue); credit = the opposite. The trial balance must balance — if it does not, something is wrong. Intuition: accounting is a conservation law for money.
 
@@ -70,7 +74,11 @@
 
 **Outcomes:** Run a close checklist; reconcile bank, control accounts, and subledgers; investigate breaks.
 
-**Video:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Video:** AccountingWorkbook — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch statement walkthroughs and ratio-analysis sessions..
 
 **Notes:** Close = cut-off → accruals → reconciliations → review → report. A reconciliation proves two records of the same thing agree. Unreconciled breaks are where fraud and error hide.
 
@@ -86,7 +94,14 @@
 
 **Outcomes:** Explain control objectives; design segregation of duties; plan an audit (materiality, risk, sampling).
 
-**Video:** Financial Markets (Lectures 12–13) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Regulation and self-regulation context.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
+**Video:** Financial Markets — Lecture 13: Banking: Successes and Failures — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-13
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Controls prevent/detect error and fraud: authorisation, segregation, reconciliation, review. Auditors assess risk, set materiality, test controls, and sample transactions. Intuition: trust is good; verification is the job.
 
@@ -134,7 +149,11 @@
 
 **Outcomes:** Apply IFRS/US GAAP basics (revenue, leases, impairment); prepare disclosure notes.
 
-**Video:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Video:** AccountingWorkbook — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch statement walkthroughs and ratio-analysis sessions..
 
 **Notes:** Standards exist so statements are comparable. Key judgements: revenue timing, lease classification, impairment triggers, provisions. When in doubt, disclose the judgement.
 
@@ -150,7 +169,11 @@
 
 **Outcomes:** Own the close; present a controllership pack; defend judgements.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Planning and control context.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** The controller's job: accurate, timely, controlled reporting that the business trusts. Pack = statements + variances + risks + actions.
 

@@ -6,7 +6,15 @@
 
 **Outcomes:** Compute probabilities, expectations, distributions; apply to insurance events.
 
-**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ · access: A · last_verified: 2026-12-07. Probability lecture. Also SOA Exam P syllabus page: https://www.soa.org/education/exam-req/edu-exam-p-detail/study/ · access: A · last_verified: 2026-12-07.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lecture 3: Probability Theory from the index.
+**Video:** SOA Exam P Study Page — Society of Actuaries
+  - URL: https://www.soa.org/education/exam-req/edu-exam-p-detail/study/
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Insurance = pooling risk. Probability of loss event × severity = expected cost. Use Poisson for claim counts, exponential/Weibull for severity, normal for aggregates with caveats.
 
@@ -22,7 +30,10 @@
 
 **Outcomes:** Discount cash flows; explain survival probabilities; compute annuity values.
 
-**Video:** Finance Theory I (15.401) — MIT OCW, Prof. Andrew Lo: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07. TVM sessions.
+**Video:** Finance Theory I (15.401) — Part I of Present Value Relations — MIT OpenCourseWare, Prof. Andrew Lo
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-i-of-present-value-relations/
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Life contingencies combine time value with survival probability. Present value of annuity-certain vs life annuity (payment only while alive). Mortality tables q_x = probability of dying between ages x and x+1.
 
@@ -38,7 +49,10 @@
 
 **Outcomes:** Compute pure premium; add expense loading; explain loss ratio.
 
-**Video:** Financial Markets (Lecture 5) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Insurance as risk management.
+**Video:** Financial Markets — Lecture 5: Insurance: The Archetypal Risk Management Institution — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-5
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Pure premium = expected loss cost per exposure. Gross premium = pure premium + expense loading + profit + risk margin. Loss ratio = incurred losses / earned premium. Combined ratio = loss ratio + expense ratio (>100% = underwriting loss).
 
@@ -70,7 +84,11 @@
 
 **Outcomes:** Explain pooling; compute standard error of mean loss; state LLN limits.
 
-**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ · access: A · last_verified: 2026-12-07. Probability/statistics.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lectures 2 (Linear Algebra) and 3 (Probability Theory) from the index.
 
 **Notes:** Pooling makes average loss predictable (LLN), but correlation (catastrophes) breaks independence. Standard error = σ/√n. Catastrophe risk needs reinsurance/capital, not just pooling.
 
@@ -86,7 +104,10 @@
 
 **Outcomes:** Explain reinsurance types; compute solvency capital need; explain risk-based capital.
 
-**Video:** Financial Markets (Lecture 5) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Insurance context.
+**Video:** Financial Markets — Lecture 5: Insurance: The Archetypal Risk Management Institution — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-5
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Reinsurance transfers risk: proportional (share premium/loss), non-proportional (excess of loss). Solvency capital = capital to survive 1-in-200-year event (approx). Regulation sets minimums (Solvency II, RBC, etc. — know your jurisdiction).
 
@@ -102,7 +123,14 @@
 
 **Outcomes:** Compare product designs; explain underwriting; assess moral hazard/adverse selection.
 
-**Video:** Financial Markets (Lectures 5, 11) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Insurance/behavioural sessions.
+**Video:** Financial Markets — Lecture 5: Insurance: The Archetypal Risk Management Institution — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-5
+  - access: A
+  - last_verified: 2026-12-07
+**Video:** Financial Markets — Lecture 11: Stocks — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-11
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Life = death benefit; health = medical expense; P&C = property/casualty. Underwriting = risk selection. Adverse selection = high-risk buys more. Moral hazard = insured takes more risk. Deductibles/co-pays mitigate moral hazard.
 

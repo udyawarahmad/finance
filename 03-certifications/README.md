@@ -29,7 +29,8 @@ Each map lists the credential, what it tests, where this curriculum overlaps, su
 - **Khan Academy** (math/statistics mastery, free account): https://www.khanacademy.org/ · access: B · last_verified: 2026-12-07
 - **MIT OCW** (no certificate — cite as coursework, not a credential): https://ocw.mit.edu · access: A · last_verified: 2026-12-07
 - **Yale Open Courses** (no certificate): https://oyc.yale.edu · access: A · last_verified: 2026-12-07
-- **NYU Aswath Damodaran** playlists/datasets (no certificate): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07
+- **AccountingWorkbook — Tony Bell** (workbook + video walkthroughs, no certificate): https://accountingworkbook.com/ · access: A · last_verified: 2026-12-07
+- **Damodaran datasets** — NYU Stern (data only, no certificate): https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html · access: A · last_verified: 2026-12-07
 - **SOA Exam P study page** (syllabus + sample exam): https://www.soa.org/education/exam-req/edu-exam-p-detail/study/ · access: A · last_verified: 2026-12-07
 - **AccountingWorkbook — Tony Bell** (workbook + walkthroughs): https://accountingworkbook.com/ · access: A · last_verified: 2026-12-07
 

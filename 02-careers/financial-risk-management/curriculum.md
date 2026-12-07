@@ -6,7 +6,10 @@
 
 **Outcomes:** Classify market/credit/operational/liquidity risks; build a register.
 
-**Video:** Financial Markets (Lecture 2) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Risk and financial crises.
+**Video:** Financial Markets — Lecture 2: The Universal Principle of Risk Management: Pooling and the Hedging of Risks — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-2
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Market = prices move. Credit = counterparty fails. Operational = process/people/system failure. Liquidity = cannot trade/fund. Register: risk, owner, likelihood, impact, controls, residual.
 
@@ -22,7 +25,11 @@
 
 **Outcomes:** Compute VaR/ES; run historical stress; interpret limits.
 
-**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ · access: A · last_verified: 2026-12-07. VaR lecture.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lecture 7: Value At Risk (VAR) Models from the index.
 
 **Notes:** VaR = quantile loss. ES = tail average (better). Stress = historical/what-if scenarios. All models fail in crises — state limits.
 
@@ -38,7 +45,14 @@
 
 **Outcomes:** Explain PD/LGD/EAD; compute expected loss; assess concentration.
 
-**Video:** Financial Markets (Lectures 8, 13) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Debt theory, banks.
+**Video:** Financial Markets — Lecture 10: Debt Markets: Term Structure — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-10
+  - access: A
+  - last_verified: 2026-12-07
+**Video:** Financial Markets — Lecture 13: Banking: Successes and Failures — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-13
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Expected loss = PD × LGD × EAD. Concentration = too much to one name/sector. Ratings are inputs, not truth.
 
@@ -54,7 +68,10 @@
 
 **Outcomes:** Map processes; design controls; track KRIs.
 
-**Video:** Financial Markets (Lecture 12) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Misbehaviour, regulation.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Operational risk = loss from failed processes/people/systems. Controls: segregation, reconciliation, limits, backups. KRIs warn before losses.
 
@@ -70,7 +87,10 @@
 
 **Outcomes:** Assess funding profiles; run liquidity stress; plan contingencies.
 
-**Video:** Financial Markets (Lecture 13) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Banking.
+**Video:** Financial Markets — Lecture 13: Banking: Successes and Failures — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-13
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Liquidity risk = cannot meet cash needs. Match asset/liability maturities; hold buffers; diversify funding. Stress: assume markets close.
 
@@ -86,7 +106,11 @@
 
 **Outcomes:** Validate models; document assumptions; set model limits.
 
-**Video:** Analytics of Finance (15.450) — MIT OCW, Prof. Leonid Kogan: https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/ · access: A · last_verified: 2026-12-07. Econometric methods.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lecture 7: Value At Risk (VAR) Models from the index.
 
 **Notes:** Model risk = loss from wrong models. Validation: conceptual soundness, backtesting, sensitivity. Every model needs an owner and a review date.
 
@@ -102,7 +126,10 @@
 
 **Outcomes:** Explain capital/liquidity regulation purpose; produce a risk report.
 
-**Video:** Financial Markets (Lecture 12) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Regulation and self-regulation.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Regulation sets minimum capital/liquidity and reporting. Risk reports must be accurate, timely, and decision-useful — not just compliant.
 
@@ -118,7 +145,10 @@
 
 **Outcomes:** Explain three lines of defence; promote risk culture; escalate.
 
-**Video:** Financial Markets (Lecture 12) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Three lines: business owns risk, risk function challenges, audit assures. Culture = incentives + speak-up + no retaliation. Escalation is a duty, not a career risk.
 
@@ -134,7 +164,10 @@
 
 **Outcomes:** Run a tabletop crisis; communicate under pressure.
 
-**Video:** Financial Markets (Lecture 2) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Risk and crises.
+**Video:** Financial Markets — Lecture 2: The Universal Principle of Risk Management: Pooling and the Hedging of Risks — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-2
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Crisis plan: triggers, decision rights, communications, liquidity actions. Tabletop exercises reveal gaps before real crises do.
 
@@ -150,7 +183,10 @@
 
 **Outcomes:** Deliver risk register, VaR/stress pack, and board risk report.
 
-**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ · access: A · last_verified: 2026-12-07.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
 
 **Checkpoint — Move on when you can…** defend all three capstones.
 

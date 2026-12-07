@@ -31,8 +31,8 @@ By the end of this module you can:
 
 **Supplementary:**
 
-- **Topics in Mathematics with Applications in Finance (18.S096)** — MIT OpenCourseWare
-  - URL: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/
+- **Topics in Mathematics with Applications in Finance (18.S096) — Lecture Videos index** — MIT OpenCourseWare
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
   - access: A
   - last_verified: 2026-12-07
   - Revisit the case-study data files as Python practice data.

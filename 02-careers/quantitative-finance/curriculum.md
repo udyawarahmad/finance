@@ -6,7 +6,11 @@
 
 **Outcomes:** Compute expectations, variance, joint distributions; apply Bayes.
 
-**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ · access: A · last_verified: 2026-12-07. Probability lecture.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lecture 3: Probability Theory from the index.
 
 **Notes:** Finance is probability with money attached. Expectation = probability-weighted average. Variance = spread. Bayes updates beliefs with evidence.
 
@@ -22,7 +26,11 @@
 
 **Outcomes:** Use matrices for portfolios; fit OLS; interpret β/R².
 
-**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ · access: A · last_verified: 2026-12-07. Linear Algebra + Regression lectures.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lectures 2 (Linear Algebra) and 6 (Regression Analysis) from the index.
 
 **Notes:** Portfolios are vectors; risk is quadratic form wᵀΣw. Regression estimates sensitivities. R² = explained variance — never proof of causation.
 
@@ -38,7 +46,11 @@
 
 **Outcomes:** Analyse returns series; estimate volatility; detect autocorrelation.
 
-**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ · access: A · last_verified: 2026-12-07. Time Series + Volatility lectures.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lectures 8 (Time Series Analysis I) and 9 (Volatility Modeling) from the index.
 
 **Notes:** Returns cluster in volatility; levels do not. ACF shows persistence. GARCH intuition: today's vol predicts tomorrow's vol.
 
@@ -54,7 +66,11 @@
 
 **Outcomes:** Explain Brownian motion; state Itô's lemma; simulate paths.
 
-**Video:** Analytics of Finance (15.450) — MIT OCW, Prof. Leonid Kogan: https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/ · access: A · last_verified: 2026-12-07. Stochastic calculus sessions.
+**Video:** Financial Markets — Lecture 23: Options Markets — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-23
+  - access: A
+  - last_verified: 2026-12-07
+  - Covers options pricing including Black-Scholes framework and stochastic concepts.
 
 **Notes:** Brownian motion = random walk with continuous paths. Itô's lemma = chain rule for stochastic processes (extra ½σ² term). Intuition: randomness has a drift correction.
 
@@ -70,7 +86,11 @@
 
 **Outcomes:** Explain risk-neutral pricing; compute Black-Scholes; hedge delta.
 
-**Video:** Analytics of Finance (15.450) — MIT OCW, Prof. Leonid Kogan: https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/ · access: A · last_verified: 2026-12-07. Derivatives sessions.
+**Video:** Financial Markets — Lecture 23: Options Markets — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-23
+  - access: A
+  - last_verified: 2026-12-07
+  - Covers options, Black-Scholes framework, and derivatives pricing concepts.
 
 **Notes:** Price = discounted expected payoff under risk-neutral measure. Delta = ∂V/∂S. Hedging = offsetting delta. Models are wrong; know how.
 
@@ -86,7 +106,11 @@
 
 **Outcomes:** Price path-dependent payoffs; estimate VaR by simulation.
 
-**Video:** Analytics of Finance (15.450) — MIT OCW, Prof. Leonid Kogan: https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/ · access: A · last_verified: 2026-12-07. Monte Carlo sessions.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lectures 8 (Time Series Analysis I) and 9 (Volatility Modeling) from the index; simulation concepts are covered across the series.
 
 **Notes:** Simulate many paths → average discounted payoff. Standard error falls as 1/√N. Antithetic variates reduce variance.
 
@@ -102,7 +126,11 @@
 
 **Outcomes:** Compute efficient frontier; optimise weights; constrain realistically.
 
-**Video:** Finance Theory I (15.401) — MIT OCW, Prof. Andrew Lo: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07. Portfolio Theory sessions.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch the Portfolio Theory sessions from the index.
 
 **Notes:** Frontier = max return per risk. Optimisation overfits; constrain weights, shrink estimates, test out-of-sample.
 
@@ -118,7 +146,10 @@
 
 **Outcomes:** Backtest a strategy; measure Sharpe; detect overfitting.
 
-**Video:** StatQuest — Josh Starmer (YouTube): https://www.youtube.com/@statquest · access: A · last_verified: 2026-12-07. Search for regression/cross-validation videos.
+**Video:** Machine Learning Fundamentals: Cross Validation — StatQuest with Josh Starmer (YouTube)
+  - URL: https://www.youtube.com/watch?v=fSytzGwwBVw
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** In-sample ≠ out-of-sample. Data snooping inflates Sharpe. Walk-forward and hold-out tests help. Transaction costs kill many strategies.
 
@@ -134,7 +165,11 @@
 
 **Outcomes:** Compute VaR/ES historically and parametrically; run stress tests.
 
-**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ · access: A · last_verified: 2026-12-07. VaR lecture.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch Lecture 7: Value At Risk (VAR) Models from the index.
 
 **Notes:** VaR = quantile; ES = average beyond VaR (better tail measure). Stress = what-if scenarios. All risk models fail in crises — state limits.
 
@@ -166,7 +201,10 @@
 
 **Outcomes:** Apply regression/trees cautiously; validate strictly.
 
-**Video:** StatQuest — Josh Starmer (YouTube): https://www.youtube.com/@statquest · access: A · last_verified: 2026-12-07. Search for decision trees / cross-validation.
+**Video:** StatQuest: Random Forests Part 1 — Building, Using and Evaluating — StatQuest with Josh Starmer (YouTube)
+  - URL: https://www.youtube.com/watch?v=J4Wdy0Wc_xQ
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** ML overfits faster than linear models. Time-series CV, not random CV. Feature leakage is the #1 error. Interpretability matters for risk.
 
@@ -182,7 +220,10 @@
 
 **Outcomes:** Deliver backtest, pricing model, and risk engine.
 
-**Video:** Analytics of Finance (15.450) — MIT OCW, Prof. Leonid Kogan: https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/ · access: A · last_verified: 2026-12-07.
+**Video:** Topics in Mathematics with Applications in Finance (18.S096) — MIT OpenCourseWare, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
 
 **Checkpoint — Move on when you can…** defend all three capstones with code and limitations.
 

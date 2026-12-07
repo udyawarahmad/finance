@@ -22,19 +22,49 @@ By the end of this module you can:
 
 **Primary course:**
 
-- **Financial Markets** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
-  - URL: https://oyc.yale.edu/economics/econ-252
+- **Financial Markets — Lecture 4: Portfolio Diversification and Supporting Financial Institutions (CAPM Model)** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-4
   - access: A
   - last_verified: 2026-12-07
-  - Watch Lectures 4 (Diversification/CAPM), 7 (Efficient Markets), 9 (Stocks), 15 (Forwards/Futures), 17 (Options), 19 (Investment Banks).
+- **Financial Markets — Lecture 6: Efficient Markets vs. Excess Volatility** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-6
+  - access: A
+  - last_verified: 2026-12-07
+- **Financial Markets — Lecture 9: Corporate Stocks** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-9
+  - access: A
+  - last_verified: 2026-12-07
+- **Financial Markets — Lecture 21: Forwards and Futures** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-21
+  - access: A
+  - last_verified: 2026-12-07
+- **Financial Markets — Lecture 23: Options Markets** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-23
+  - access: A
+  - last_verified: 2026-12-07
+- **Financial Markets — Lecture 17: Investment Banking and Secondary Markets** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-17
+  - access: A
+  - last_verified: 2026-12-07
 
 **Supplementary (theory):**
 
-- **Finance Theory I (15.401)** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
-  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/
+- **Finance Theory I (15.401) — Part I of Fixed-Income Securities** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-i-of-fixed-income-securities/
   - access: A
   - last_verified: 2026-12-07
-  - Watch Fixed-Income, Equities, Portfolio Theory, and Options sessions.
+- **Finance Theory I (15.401) — Equities** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/equities/
+  - access: A
+  - last_verified: 2026-12-07
+- **Finance Theory I (15.401) — Part I of Portfolio Theory** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-ii-of-risk-and-return-1/
+  - access: A
+  - last_verified: 2026-12-07
+- **Finance Theory I (15.401) — Part I of Options** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-ii-of-forward-and-futures-contracts-1/
+  - access: A
+  - last_verified: 2026-12-07
 
 ## 4. Original notes
 

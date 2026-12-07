@@ -6,7 +6,10 @@
 
 **Outcomes:** Explain property types; describe real estate market segments; read market data.
 
-**Video:** Real Estate Finance and Investment (11.431J) — MIT OCW, Profs. David Geltner/Tod McGrath: https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/ · access: A · last_verified: 2026-12-07. Market sessions.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Types: office, retail, industrial, multifamily, hospitality, land. Markets are local, illiquid, slow-moving. Cycles: recovery, expansion, hyper-supply, recession.
 
@@ -22,7 +25,11 @@
 
 **Outcomes:** Compute NOI; apply cap rate; value via direct capitalisation and DCF.
 
-**Video:** Real Estate Finance and Investment (11.431J) — MIT OCW: https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/ · access: A · last_verified: 2026-12-07. Valuation sessions.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** NOI = gross income − vacancy − operating expenses (excludes debt service and capex). Value = NOI / cap rate. Cap rate reflects risk and growth expectations.
 
@@ -38,7 +45,10 @@
 
 **Outcomes:** Explain lease types (gross, net, percentage); build a rent roll; model rollover.
 
-**Video:** Real Estate Finance and Investment (11.431J) — MIT OCW: https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/ · access: A · last_verified: 2026-12-07. Lease sessions.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Gross lease = landlord pays opex. Net lease (NNN) = tenant pays taxes/insurance/maintenance. Percentage rent = base + % of sales. Rollover risk = leases expiring together.
 
@@ -54,7 +64,10 @@
 
 **Outcomes:** Model development costs; compute residual land value; test go/no-go.
 
-**Video:** Real Estate Finance and Investment (11.431J) — MIT OCW: https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/ · access: A · last_verified: 2026-12-07. Development sessions.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Feasibility = completed value ≥ cost + profit margin. Residual land value = value − costs − required profit. Construction, leasing, and sale timing all matter.
 
@@ -70,7 +83,11 @@
 
 **Outcomes:** Underwrite an acquisition: entry cap, exit cap, hold period, IRR/equity multiple.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. DCF sessions.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Underwrite = project cash flows, financing, sale. Returns from NOI growth, cap-rate change, leverage. Stress: exit cap +50 bps, rent −10%.
 
@@ -86,7 +103,10 @@
 
 **Outcomes:** Explain senior debt, mezzanine, equity; compute LTV/DSCR; structure deals.
 
-**Video:** Real Estate Finance and Investment (11.431J) — MIT OCW: https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/ · access: A · last_verified: 2026-12-07. Financing sessions.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Capital stack: senior debt → mezzanine → preferred equity → common equity. LTV = loan/value. DSCR = NOI/debt service. Risk/return rises up the stack.
 
@@ -102,7 +122,10 @@
 
 **Outcomes:** Explain the real estate cycle; use vacancy/absorption/construction data; time decisions.
 
-**Video:** Real Estate Finance and Investment (11.431J) — MIT OCW: https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/ · access: A · last_verified: 2026-12-07. Cycle sessions.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Cycle phases: recovery, expansion, hyper-supply, recession. Leading indicators: vacancy, absorption, starts, permits. Markets lag the macro cycle.
 
@@ -118,7 +141,11 @@
 
 **Outcomes:** Explain REIT structure; compute FFO/AFFO; compare listed vs direct.
 
-**Video:** Finance Theory I (15.401) — MIT OCW, Prof. Andrew Lo: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07. REIT/equity sessions.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch the equity / REIT sessions from the index.
 
 **Notes:** REITs = companies owning income real estate, required to distribute most income. FFO = net income + depreciation − gains on sales. AFFO adjusts for recurring capex. Listed = liquid, volatile; direct = illiquid, controlled.
 
@@ -134,7 +161,10 @@
 
 **Outcomes:** Assess property risks; explain green building basics; climate risk.
 
-**Video:** Real Estate Finance and Investment (11.431J) — MIT OCW: https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/ · access: A · last_verified: 2026-12-07.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Risks: market, credit, obsolescence, climate (flood, heat, regulation). Green buildings can command rents but cost more to build. ESG data is improving but incomplete.
 
@@ -150,7 +180,10 @@
 
 **Outcomes:** Deliver acquisition underwriting, development feasibility, and portfolio review.
 
-**Video:** Real Estate Finance and Investment (11.431J) — MIT OCW: https://ocw.mit.edu/courses/11-431j-real-estate-finance-and-investment-fall-2006/ · access: A · last_verified: 2026-12-07.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Checkpoint — Move on when you can…** defend all three capstones.
 

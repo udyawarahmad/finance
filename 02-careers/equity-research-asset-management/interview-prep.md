@@ -34,5 +34,5 @@ Use this structure: **Situation → Approach → Numbers → Judgement → Risks
 
 ## Free practice resources
 
-- **Valuation + Investment Philosophies playlists** — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists (access: A, last_verified: 2026-12-07)
-- **18.S096 case studies** — MIT OCW: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ (access: A, last_verified: 2026-12-07)
+- **Finance Theory I (15.401)** — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/ (access: A, last_verified: 2026-12-07)
+- **18.S096 case studies** — MIT OpenCourseWare, Lecture Videos index: https://ocw.mit.edu/courses/mathematics/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/resources/lecture-videos/ (access: A, last_verified: 2026-12-07)

@@ -1,27 +1,21 @@
 # Commercial Banking & Credit Analysis — Resources
 
-> Verified free resources only.
+> Verified free resources only. Every entry records access and last_verified.
 
-- **Financial Markets (ECON 252)** — Yale Open Courses, Prof. Robert Shiller
-  - URL: https://oyc.yale.edu/economics/econ-252
+- **Financial Markets — Lecture 13: Banking: Successes and Failures** — Yale Open Courses, Prof. Robert Shiller (Undergraduate)
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-13
   - access: A
   - last_verified: 2026-12-07
-  - Why it fits: banking, debt theory, leverage cycles.
+  - Why it fits: banking, credit risk, and lending context.
 
-- **Accounting 101 playlist** — NYU Stern, Prof. Aswath Damodaran (YouTube)
-  - URL: https://www.youtube.com/@AswathDamodaranonValuation/playlists
-  - access: A
-  - last_verified: 2026-12-07
-  - Why it fits: spreading and ratio analysis.
-
-- **AccountingWorkbook** — Tony Bell
+- **AccountingWorkbook** — Tony Bell (free workbook + video walkthroughs)
   - URL: https://accountingworkbook.com/
   - access: A
   - last_verified: 2026-12-07
-  - Why it fits: cash flow and statement practice.
+  - Why it fits: spreading and ratio analysis; cash flow and statement practice with video walkthroughs.
 
-- **Corporate Finance playlist** — NYU Stern, Prof. Aswath Damodaran (YouTube)
-  - URL: https://www.youtube.com/@AswathDamodaranonValuation/playlists
+- **Finance Theory I (15.401)** — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
   - access: A
   - last_verified: 2026-12-07
-  - Why it fits: capital structure and loan pricing context.
+  - Why it fits: capital structure and loan pricing context for credit analysis.

@@ -4,12 +4,11 @@
 
 ## MIT OpenCourseWare
 
-- **Finance Theory I (15.401)** — MIT Sloan, Prof. Andrew Lo (Graduate)
-  - Course page: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/
-  - YouTube playlist: https://www.youtube.com/playlist?list=PLUl4u3cNGP63B2lDhyKOsImI7FjCf6eDW
+- **Finance Theory I (15.401)** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - Lecture Videos index: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
   - access: A
   - last_verified: 2026-12-07
-  - Why it fits: the theory spine of the Core — present value, portfolio theory, CAPM, efficient markets, derivatives. Includes slides, problem sets, and exams with solutions.
+  - Why it fits: the theory spine of the Core — present value, portfolio theory, CAPM, efficient markets, derivatives. Select individual lectures from the index.
 
 - **Topics in Mathematics with Applications in Finance (18.S096)** — MIT Mathematics, Dr. Peter Kempthorne et al. (Undergraduate)
   - Course page: https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/
@@ -17,14 +16,29 @@
   - last_verified: 2026-12-07
   - Why it fits: linear algebra, probability, regression, VaR, time series, volatility — the quantitative backbone for Core 02 and the ER/AM track.
 
-## NYU Stern — Aswath Damodaran
+## MIT OpenCourseWare — Finance Theory I (15.401)
 
-- **YouTube channel (all playlists)** — NYU Stern, Prof. Aswath Damodaran
-  - Channel: https://www.youtube.com/@AswathDamodaranonValuation
-  - Playlists index: https://www.youtube.com/@AswathDamodaranonValuation/playlists
+- **Lecture Videos index** — MIT OpenCourseWare, Prof. Andrew Lo
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
   - access: A
   - last_verified: 2026-12-07
-  - Why it fits: complete Corporate Finance, Valuation, Investment Philosophies, Accounting, and Statistics courses. Use the playlists index to find the current semester playlist for each course.
+  - Why it fits: corporate finance theory, cost of capital, capital budgeting, and M&A sessions. Select individual lectures from the index.
+
+- **Part I of Present Value Relations** — MIT OpenCourseWare, Prof. Andrew Lo
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-i-of-present-value-relations/
+  - access: A
+  - last_verified: 2026-12-07
+  - Why it fits: time value of money and present value foundations.
+
+## Yale Open Courses — Financial Markets (ECON 252)
+
+- **Lecture 12: Real Estate Finance and Its Vulnerability to Crisis** — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
+  - Why it fits: real estate markets, financing, and institutional context.
+
+## Damodaran Datasets — NYU Stern
 
 - **Datasets (current + archived)** — NYU Stern
   - Current data: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html

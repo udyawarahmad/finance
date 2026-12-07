@@ -6,7 +6,10 @@
 
 **Outcomes:** Explain E/S/G pillars; define materiality (financial vs impact); describe frameworks.
 
-**Video:** Financial Markets (Lecture 23) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. ESG/sustainable finance context.
+**Video:** Financial Markets — Lecture 23: Options Markets — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-23
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** E = environment (carbon, waste, water), S = social (labour, diversity, community), G = governance (board, pay, ethics). Materiality: financial (ESG affects company value) vs impact (company affects world). SASB, GRI, TCFD are leading frameworks.
 
@@ -22,7 +25,11 @@
 
 **Outcomes:** Explain ESG ratings; compare providers; identify greenwashing red flags.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Valuation/social responsibility context.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** ESG ratings diverge (low correlation) — methodology matters. Greenwash = overstating sustainability. Check: targets vs actions, disclosures vs reality, third-party assurance.
 
@@ -38,7 +45,10 @@
 
 **Outcomes:** Explain physical vs transition risk; give examples; link to financial impact.
 
-**Video:** Financial Markets (Lecture 2) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Risk and crises context.
+**Video:** Financial Markets — Lecture 2: The Universal Principle of Risk Management: Pooling and the Hedging of Risks — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-2
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Physical = acute (storms, floods) and chronic (sea level, heat). Transition = policy, technology, market, reputation shifts as economy decarbonises. Both flow to credit, market, and operational risk.
 
@@ -54,7 +64,11 @@
 
 **Outcomes:** Explain green/sustainability-linked bonds and loans; sustainable funds; use of proceeds.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Bond/capital markets context.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Green bond = proceeds earmarked for green projects. Sustainability-linked = coupon tied to ESG targets. Sustainable funds = ESG integration, exclusion, impact, or thematic. Greenwash risk: proceeds not actually green.
 
@@ -70,7 +84,11 @@
 
 **Outcomes:** Adjust valuation for ESG risks; explain integration vs exclusion vs impact.
 
-**Video:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Risk adjustment in DCF.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Integration = ESG into cash flows/discount rate (higher risk → higher WACC → lower value). Exclusion = avoid sectors. Impact = target measurable outcomes. ESG alpha is debated — state evidence honestly.
 
@@ -86,7 +104,10 @@
 
 **Outcomes:** Explain Scope 1/2/3 emissions; carbon credits; offsets limits.
 
-**Video:** Financial Markets (Lecture 23) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07.
+**Video:** Financial Markets — Lecture 23: Options Markets — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-23
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Scope 1 = direct, Scope 2 = purchased energy, Scope 3 = value chain (hardest, largest often). Offsets = verified reductions elsewhere; additionality/permanence problems. Carbon price varies by market.
 
@@ -102,7 +123,10 @@
 
 **Outcomes:** Explain key disclosure regimes; state what they require; know limits.
 
-**Video:** Financial Markets (Lecture 12) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Regulation context.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** SFDR (EU) = fund sustainability disclosures + article classification. TCFD = climate risk governance/strategy/risk/metrics. CSRD (EU) = corporate sustainability reporting. Rules change — cite version and jurisdiction.
 
@@ -118,7 +142,11 @@
 
 **Outcomes:** Explain stewardship, voting, engagement; design an engagement plan.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Corporate governance context.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Stewardship = using ownership rights (voting, dialogue) to influence companies. Escalation: dialogue → vote against → public stance → divestment. Document objectives and outcomes.
 
@@ -134,7 +162,10 @@
 
 **Outcomes:** Explain impact measurement; link to UN SDGs; avoid attribution overreach.
 
-**Video:** Financial Markets (Lecture 23) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Finance for real people.
+**Video:** Financial Markets — Lecture 23: Options Markets — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-23
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Impact = measurable outcomes attributable to capital. SDGs = 17 global goals (climate, poverty, etc.) as a framing, not a scorecard. Attribution is hard — avoid claiming credit you cannot support.
 
@@ -150,7 +181,11 @@
 
 **Outcomes:** Deliver ESG integration, climate-risk assessment, and sustainable-product review.
 
-**Video:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Checkpoint — Move on when you can…** defend all three capstones.
 

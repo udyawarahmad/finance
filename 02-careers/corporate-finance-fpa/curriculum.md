@@ -6,7 +6,11 @@
 
 **Outcomes:** Build a driver-based budget (volume × price × cost); split fixed/variable costs; explain top-down vs bottom-up planning.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Financial planning and growth sessions.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Good budgets are driver-based, not last-year-plus-5%. Revenue = volume × price; costs split fixed/variable. Rolling forecasts update quarterly; the annual budget sets targets. Intuition: budget = the plan expressed in numbers; every line should trace to a driver.
 
@@ -22,7 +26,11 @@
 
 **Outcomes:** Build a 12-month rolling forecast; plan working capital; forecast cash needs.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** Rolling forecasts extend 12 months from now (not calendar-year). Working capital = receivables + inventory − payables; growth consumes cash. Cash forecast = profit + non-cash items − WC − capex ± financing.
 
@@ -38,7 +46,11 @@
 
 **Outcomes:** Produce an actual-vs-budget pack; decompose variance into price/volume/mix/cost; write actionable commentary; design a KPI dashboard.
 
-**Core free video course:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Interpreting statements for decisions.
+**Core free video course:** AccountingWorkbook — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch statement walkthroughs and ratio-analysis sessions.
 
 **Notes:** Report: actual, budget, variance ($ and %), driver commentary, action. Variance decomposition answers "why?" KPIs must be few, owned, and tied to value drivers (conversion, churn, margin, cash). A dashboard nobody acts on is decoration.
 
@@ -54,7 +66,11 @@
 
 **Outcomes:** Appraise capex with NPV/IRR/payback; use incremental cash flows; justify the discount rate; show sensitivity.
 
-**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo (Graduate): https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07. Capital Budgeting sessions + problem sets.
+**Core free video course:** Finance Theory I (15.401) — Part II of Capital Budgeting — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-ii-of-capital-budgeting/
+  - access: A
+  - last_verified: 2026-12-07
+  - Capital Budgeting sessions and problem sets.
 
 **Notes:** Investment cases: incremental cash flows only (ignore sunk costs), include WC/capex, discount at opportunity cost of capital (WACC or divisional rate), show payback as secondary. NPV > 0 = create value. IRR can mislead with non-conventional cash flows — check NPV.
 
@@ -70,7 +86,11 @@
 
 **Outcomes:** Manage receivables/inventory/payables; compute cash conversion cycle; improve cash flow.
 
-**Core free video course:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** AccountingWorkbook — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch working-capital, receivables, and cash-flow walkthroughs.
 
 **Notes:** CCC = DIO + DSO − DPO. Shorter CCC = less cash trapped. Growth can destroy cash even when profitable (overtrading). Manage each component: collect faster, hold less inventory, pay later (within terms).
 
@@ -86,7 +106,11 @@
 
 **Outcomes:** Compute contribution margin; break-even volume; support pricing decisions with scenarios.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** Contribution = price − variable cost. Break-even volume = fixed cost / contribution per unit. Pricing must cover variable cost and contribute to fixed cost/profit. Elasticity awareness: lower price only if volume rises enough.
 
@@ -102,7 +126,11 @@
 
 **Outcomes:** Compute WACC; explain cost of equity (CAPM) and cost of debt; set divisional hurdle rates.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Cost of capital sessions.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** WACC = E/V×Re + D/V×Rd×(1−t). Cost of equity via CAPM: Rf + β×ERP. Divisional hurdle rates reflect divisional risk, not company average. Use Damodaran data for inputs; state them.
 
@@ -118,7 +146,11 @@
 
 **Outcomes:** Explain trade-off theory (tax shield vs distress costs); dividend vs buyback; payout signalling.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Capital structure and payout sessions.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** More debt = tax shield but higher distress cost. Optimal structure balances. Dividends signal stability; buybacks are flexible. Payout should match investment opportunities and cash generation.
 
@@ -134,7 +166,11 @@
 
 **Outcomes:** Build an integrated 3-statement forecast; reconcile to actuals; stress-test scenarios.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** Integrated model: P&L → balance sheet → cash flow, linked. Plug = revolver or cash. Balance-sheet checks = key control. Stress: revenue −20%, margin −5pp — does the company breach covenants or run out of cash?
 
@@ -150,7 +186,15 @@
 
 **Outcomes:** Write executive summaries; present to non-finance leaders; translate numbers into decisions.
 
-**Core free video course:** Financial Markets (Lectures 1–2) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Finance for real people / communication context.
+**Core free video course:** Financial Markets — Lecture 1: Introduction and What this Course Will Do for You — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-1
+  - access: A
+  - last_verified: 2026-12-07
+**Core free video course:** Financial Markets — Lecture 2: The Universal Principle of Risk Management: Pooling and the Hedging of Risks — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-2
+  - access: A
+  - last_verified: 2026-12-07
+  - Finance for real people / communication context.
 
 **Notes:** FP&A is business partnering: numbers → insights → decisions. Lead with the decision needed, then the numbers. One page, three bullets, one recommendation. Avoid jargon; explain implications, not just variances.
 
@@ -166,7 +210,11 @@
 
 **Outcomes:** Build base/bull/bear scenarios; understand probability-weighted outcomes; avoid false precision.
 
-**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07. Uncertainty/scenario sessions.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select uncertainty/scenario sessions from the lecture index.
 
 **Notes:** Scenarios = base/bull/bear with probabilities, not just ±10%. Expected value = Σ probability × outcome. False precision: a model to one decimal doesn't mean the future is known. Show ranges.
 
@@ -182,7 +230,11 @@
 
 **Outcomes:** Deliver the annual plan + investment case capstone; defend under questioning.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Checkpoint — Move on when you can…** defend budget, variance pack, and investment case.
 

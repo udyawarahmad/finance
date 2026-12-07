@@ -22,19 +22,22 @@ By the end of this module you can:
 
 **Primary course:**
 
-- **Corporate Finance playlist** — NYU Aswath Damodaran (YouTube)
-  - URL: https://www.youtube.com/@AswathDamodaranonValuation/playlists
+- **Finance Theory I (15.401)** — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
   - access: A
   - last_verified: 2026-12-07
-  - Find the current "Corporate Finance" playlist on the channel playlists page. Watch the time-value, investment analysis, and cost-of-capital sessions.
+  - Watch sessions on time value of money, investment analysis, and cost of capital from the index.
 
 **Supplementary (theory):**
 
-- **Finance Theory I (15.401)** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
-  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/
+- **Finance Theory I (15.401) — Part I of Present Value Relations** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-i-of-present-value-relations/
   - access: A
   - last_verified: 2026-12-07
-  - Watch the Capital Budgeting and Present Value Relations sessions.
+- **Finance Theory I (15.401) — Part II of Capital Budgeting** — MIT OpenCourseWare, Prof. Andrew Lo (Graduate)
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-ii-of-capital-budgeting/
+  - access: A
+  - last_verified: 2026-12-07
 
 ## 4. Original notes
 

@@ -34,5 +34,5 @@ Use this structure: **Situation → Approach → Numbers → Judgement → Risks
 
 ## Free practice resources
 
-- **Valuation playlist** — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists (access: A, last_verified: 2026-12-07)
+- **Finance Theory I (15.401)** — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/ (access: A, last_verified: 2026-12-07)
 - **Finance Theory I problem sets** — MIT OCW: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ (access: A, last_verified: 2026-12-07)

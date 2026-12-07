@@ -6,7 +6,11 @@
 
 **Outcomes:** Build a DCF from financial statements; forecast FCFF; discount at WACC; add terminal value; derive equity value.
 
-**Core free video course:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Watch DCF estimation and WACC sessions.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** DCF = forecast FCFF → discount at WACC → add terminal value (Gordon growth or exit multiple). EV = sum of discounted FCFF + TV. Equity value = EV − net debt. Intuition: value is the cash a business can pay out, discounted for time and risk.
 
@@ -22,7 +26,11 @@
 
 **Outcomes:** Select peers; compute EV/EBITDA, EV/Revenue, P/E; present median/mean/range; pick the right multiple.
 
-**Core free video course:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** EV/EBITDA for capital-intensive or uneven-depreciation firms; EV/Revenue for early/high-growth; P/E only with care (earnings quality varies, distortive). Comps give market range, not truth. Never average across non-comparable firms.
 
@@ -38,7 +46,11 @@
 
 **Outcomes:** Explain precedent deals; compute premiums paid; use as valuation floor/context.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. M&A and control premium sessions.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Precedents = actual prices paid for control. Include control premium (often 20–40%+). Deal context matters (synergies, distress, auctions). Precedents often set a valuation floor in hot markets.
 
@@ -54,7 +66,11 @@
 
 **Outcomes:** Build a football-field chart; present a valuation range; state the 3 assumptions that move value most.
 
-**Core free video course:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** A valuation is a range, not a point. Football field overlays DCF, comps, precedents, 52-week range. Overlap = defensible zone. Sensitivity: WACC ±100 bps, terminal growth ±0.5% can swing value 20%+.
 
@@ -70,7 +86,11 @@
 
 **Outcomes:** Link the three statements; make non-GAAP adjustments (one-offs, D&A, WC); understand EBITDA vs FCFF.
 
-**Core free video course:** Accounting 101 playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** AccountingWorkbook — Tony Bell (free workbook + video walkthroughs)
+  - URL: https://accountingworkbook.com/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch statement walkthroughs and ratio-analysis sessions..
 
 **Notes:** Bankers adjust reported numbers for comparability: remove one-offs, add back D&A, adjust working capital. EBITDA is a proxy, not cash — FCFF = EBIT(1−t) + D&A − capex − ΔWC.
 
@@ -86,7 +106,11 @@
 
 **Outcomes:** Build sources & uses; balance the model; compute transaction fees and financing effects.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** Sources = uses: (debt + equity + cash) = (purchase price + fees + refinanced debt). Fees (advisory, financing, legal) are real costs — include them. Balance the model before accretion/dilution.
 
@@ -102,7 +126,11 @@
 
 **Outcomes:** Compute pro-forma EPS; assess accretion/dilution; explain why accretive ≠ good.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** Accretion/dilution = pro-forma EPS vs acquirer standalone EPS. Driven by P/E of acquirer vs target, financing mix, synergies. An accretive deal can destroy value if overpaid; a dilutive deal can create value.
 
@@ -118,7 +146,11 @@
 
 **Outcomes:** Build a simple LBO; compute entry EV, debt paydown, exit equity, IRR/MOIC.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Leverage sessions.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** LBO = acquire with mostly debt, pay down debt, exit. Returns from: EBITDA growth, deleveraging, multiple expansion. Stress the downside — leverage amplifies losses.
 
@@ -134,7 +166,15 @@
 
 **Outcomes:** Describe sell-side/buy-side process; outline teaser, CIM, LOI, SPA; explain exclusivity and break fees.
 
-**Core free video course:** Financial Markets (Lectures 19–20) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Investment banking and underwriting.
+**Core free video course:** Financial Markets — Lecture 19: Brokerage, ECNs, etc. — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-19
+  - access: A
+  - last_verified: 2026-12-07
+**Core free video course:** Financial Markets — Lecture 20: Guest Lecture by Stephen Schwarzman — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-20
+  - access: A
+  - last_verified: 2026-12-07
+  - Investment banking and underwriting.
 
 **Notes:** Sell-side: mandate → valuation → teaser → NDA → CIM → management meetings → IOIs/BOs → SPA → signing/closing. Documents must tie — numbers consistent across teaser, CIM, model. Exclusivity and break fees protect process integrity.
 
@@ -150,7 +190,11 @@
 
 **Outcomes:** Build a pitch-book valuation page; structure a pitch; present with caveats.
 
-**Core free video course:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Notes:** Pitch = context → problem → solution → credentials → next step. Valuation page must show methodology, assumptions, range, and caveats. Clients buy judgement, not spreadsheets.
 
@@ -166,7 +210,14 @@
 
 **Outcomes:** Explain price vs structure; earnouts, locked-box vs completion accounts, MAC clauses.
 
-**Core free video course:** Financial Markets (Lectures 19–20) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07.
+**Core free video course:** Financial Markets — Lecture 19: Brokerage, ECNs, etc. — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-19
+  - access: A
+  - last_verified: 2026-12-07
+**Core free video course:** Financial Markets — Lecture 20: Guest Lecture by Stephen Schwarzman — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-20
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Price is not everything: structure (cash vs stock), earnouts (bridge valuation gaps), locked-box vs completion accounts (working capital mechanics), MAC (material adverse change) protection. Align incentives.
 
@@ -182,7 +233,11 @@
 
 **Outcomes:** Deliver the sell-side valuation + merger model capstone; defend under questioning.
 
-**Core free video course:** Valuation playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07.
+**Core free video course:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index..
 
 **Checkpoint — Move on when you can…** defend valuation range, merger model, and recommendation.
 

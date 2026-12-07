@@ -6,7 +6,10 @@
 
 **Outcomes:** Run a discovery meeting; set SMART goals; document facts.
 
-**Video:** Financial Markets (Lecture 23) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Finance for real people.
+**Video:** Financial Markets — Lecture 23: Options Markets — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-23
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Planning starts with the person, not the product. SMART goals: specific, measurable, achievable, relevant, time-bound. Document facts before recommendations.
 
@@ -22,7 +25,11 @@
 
 **Outcomes:** Build a cash-flow plan; prioritise debt repayment; build emergency funds.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Payout and personal finance context.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Cash flow first: income − essentials − debt − savings. High-interest debt before investing (usually). Emergency fund = 3–6 months essentials.
 
@@ -38,7 +45,10 @@
 
 **Outcomes:** Assess protection gaps; explain term vs whole life; size cover.
 
-**Video:** Financial Markets (Lecture 5) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Insurance as risk management.
+**Video:** Financial Markets — Lecture 5: Insurance: The Archetypal Risk Management Institution — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-5
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Insurance covers catastrophic, low-probability losses. Term life = pure protection. Size cover by income need, not rules of thumb alone.
 
@@ -54,7 +64,10 @@
 
 **Outcomes:** Model retirement funding; test assumptions; explain sequence risk.
 
-**Video:** Finance Theory I (15.401) — MIT OCW, Prof. Andrew Lo: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07. Present value and annuities.
+**Video:** Finance Theory I (15.401) — Part I of Present Value Relations — MIT OpenCourseWare, Prof. Andrew Lo
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-i-of-present-value-relations/
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Retirement = save enough, invest appropriately, withdraw sustainably. Sequence risk: early losses hurt most. Test return, inflation, longevity assumptions.
 
@@ -70,7 +83,11 @@
 
 **Outcomes:** Explain asset classes; set target allocation; rebalance.
 
-**Video:** Finance Theory I (15.401) — MIT OCW, Prof. Andrew Lo: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ · access: A · last_verified: 2026-12-07. Portfolio Theory.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Watch the Portfolio Theory sessions from the index.
 
 **Notes:** Allocation drives most outcomes. Risk capacity (ability) vs tolerance (comfort). Rebalance to target; use new cash first.
 
@@ -86,7 +103,11 @@
 
 **Outcomes:** Explain tax-advantaged accounts generally; locate assets efficiently.
 
-**Video:** Corporate Finance playlist — NYU Aswath Damodaran (YouTube): https://www.youtube.com/@AswathDamodaranonValuation/playlists · access: A · last_verified: 2026-12-07. Tax and capital structure context.
+**Video:** Finance Theory I (15.401) — MIT OpenCourseWare, Prof. Andrew Lo, Lecture Videos index
+  - URL: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/lecture-videos/
+  - access: A
+  - last_verified: 2026-12-07
+  - Select relevant sessions from the index.
 
 **Notes:** Tax rules vary by country and change often. General principles: use tax-advantaged accounts, harvest losses where allowed, hold tax-inefficient assets in sheltered accounts. **Always refer clients to qualified tax professionals — this track is not tax advice.**
 
@@ -102,7 +123,10 @@
 
 **Outcomes:** Identify biases; communicate plans; manage expectations.
 
-**Video:** Financial Markets (Lecture 11) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Behavioural finance.
+**Video:** Financial Markets — Lecture 11: Stocks — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-11
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Loss aversion, overconfidence, anchoring distort decisions. Good planners design for behaviour: automate, default, review. Communicate in plain language.
 
@@ -118,7 +142,10 @@
 
 **Outcomes:** Explain wills, beneficiaries, and basic estate concepts generally.
 
-**Video:** Financial Markets (Lecture 22) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Public and non-profit finance context.
+**Video:** Financial Markets — Lecture 22: Stock Index, Oil and Other Futures Markets — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-22
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Estate planning = wills, beneficiaries, powers of attorney. Laws vary widely. **Refer to qualified legal professionals — this track is not legal advice.**
 
@@ -134,7 +161,10 @@
 
 **Outcomes:** Apply fiduciary principles; document suitability; manage conflicts.
 
-**Video:** Financial Markets (Lecture 12) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07. Regulation and self-regulation.
+**Video:** Financial Markets — Lecture 12: Real Estate Finance and Its Vulnerability to Crisis — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-12
+  - access: A
+  - last_verified: 2026-12-07
 
 **Notes:** Client interest first. Suitability = recommendation fits needs/capacity. Disclose conflicts, fees, and risks. Document everything.
 
@@ -150,7 +180,10 @@
 
 **Outcomes:** Deliver full plan, retirement case, and review.
 
-**Video:** Financial Markets (Lecture 23) — Yale Open Courses, Prof. Robert Shiller: https://oyc.yale.edu/economics/econ-252 · access: A · last_verified: 2026-12-07.
+**Video:** Financial Markets — Lecture 23: Options Markets — Yale Open Courses, Prof. Robert Shiller
+  - URL: https://oyc.yale.edu/economics/econ-252-11/lecture-23
+  - access: A
+  - last_verified: 2026-12-07
 
 **Checkpoint — Move on when you can…** defend all three capstones.
 
