@@ -42,4 +42,6 @@
 
 **Model answer outline:** DCF with WACC ~9–11% (justify from Damodaran beta/ERP), terminal growth 2–3%, EV/EBITDA comps median as cross-check, sources & uses balanced, accretion tested at ±200 bps rates, recommendation follows from range vs price. Your numbers will differ by company — the *structure and reasoning* are what is assessed.
 
+**Worked example (synthetic data):** See `../../04-worked-examples/ib-capstone/` for a complete worked example of this capstone using synthetic company data. Includes dataset, Python model (DCF + comps + merger), Markdown write-up, and SOURCES.md. Use as a template for structure and reasoning — substitute real company data for your actual deliverable.
+
 **Deliverables:** Excel model (auditable) + PDF write-up + SOURCES.md. Save under `finance-work/capstone-ib/`.
