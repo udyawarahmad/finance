@@ -21,14 +21,14 @@
 | 13 | Actuarial Science & Insurance | Pricing model (frequency/severity) | Reserving analysis (chain-ladder, IBNR) | Product & portfolio review |
 | 14 | ESG & Sustainable Finance | ESG integration case | Climate risk assessment | Sustainable product review |
 
-Each track has ≥3 substantial capstones. Briefs, datasets, rubrics, and model-answer outlines: see each track's [projects.md](../02-careers/README.md) (link to each track folder).
+Each track has ≥3 substantial capstones. Briefs, datasets, rubrics, and model-answer outlines: see each track's own `projects.md` (linked from the [track chooser](../02-careers/README.md)).
 
 ## Capstone standards (all tracks, all levels)
 
 Every capstone — mini-project or full — must include:
 
 1. **Model** (Excel, auditable; Python where relevant): inputs separated from formulas, formulas visible, checks included, no hard-coded outputs.
-2. **Write-up** (PDF or Markdown, 2–8 pages depending on level): situation → approach → numbers → judgement → risks.
+2. **Write-up** (PDF or Markdown, typically 2–8 pages depending on level and track brief): situation → approach → numbers → judgement → risks. Track-specific briefs may specify different page counts; follow the track brief where it differs.
 3. **SOURCES.md**: dataset names, providers, URLs, download dates, adjustments made. Real public data preferred; synthetic data must be documented.
 4. **Reproducibility**: someone else could rebuild your numbers from your sources + model.
 5. **Assumptions & limitations**: state every material assumption and where the model can fail.

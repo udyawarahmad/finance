@@ -12,6 +12,6 @@
 | 06 | [Markets & Instruments](06-markets-and-instruments/README.md) | Stocks, bonds, derivatives, how markets work | 15–20 |
 | 07 | [Excel, Python & SQL](07-excel-python-sql/README.md) | Modelling toolkit for every track | 20–25 |
 
-**Total: ~120–160 hours.** Each module follows the template: outcomes → free video course → original notes → practice → checkpoint → mini-project.
+**Total: ~125–164 hours** (sum of module ranges above). Each module follows the template: outcomes → free video course → original notes → practice → checkpoint → mini-project.
 
 **How to use this folder:** start at [01-financial-orientation](01-financial-orientation/README.md). Do not skip ahead — later modules assume earlier ones. After Core 05, read the [career chooser](../02-careers/README.md) and pick a track, but still finish Core 06–07 first.

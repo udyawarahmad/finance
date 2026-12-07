@@ -134,9 +134,13 @@
 
 **Notes:** Accretion/dilution = pro-forma EPS vs acquirer standalone EPS. Driven by P/E of acquirer vs target, financing mix, synergies. An accretive deal can destroy value if overpaid; a dilutive deal can create value.
 
-**Worked example:** Acquirer EPS $2.00, P/E 20×. Target earnings $10m, P/E 15×, bought at 15× → $150m. Financed with debt at 6% → interest cost. Compute pro-forma EPS.
+**Worked example:** Acquirer: EPS $2.00, 100m shares, P/E 20× → market cap $400m, earnings $200m. Target: earnings $10m, P/E 15×, bought at 15× → $150m enterprise value. Financed 100% with debt at 6% → annual interest $9m. Tax rate 25%.
 
-**Practice:** Model accretion/dilution at 3 financing mixes. *Solution: all-cash vs all-debt vs 50/50.*
+Pro-forma combined earnings = $200m + $10m − $9m × (1−0.25) = $193.25m.
+Pro-forma shares = 100m (no new shares issued, all debt). Pro-forma EPS = $193.25m / 100m = $1.93.
+Accretive/dilutive: $1.93 < $2.00 → dilutive by $0.07 (3.5%).
+
+**Practice:** Model accretion/dilution at 3 financing mixes using the data above: (1) all-cash ($150m cash, no interest), (2) all-debt at 6%, (3) 50/50 cash/debt. *Solution: all-cash EPS = ($200m+$10m)/100m = $2.10 (accretive); all-debt EPS = $1.93 (dilutive); 50/50 = ($200m+$10m−$4.5m×0.75)/100m = $2.01 (slightly accretive).*
 
 **Checkpoint — Move on when you can…** build accretion/dilution and critique it.
 

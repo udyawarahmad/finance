@@ -1,6 +1,6 @@
 # Interview Playbook
 
-> Use your track's [interview-prep.md](../02-careers/investment-banking-ma/interview-prep.md) for technical questions. This file covers the process.
+> Use your track's `interview-prep.md` (in your track folder under `02-careers/`, linked from the [track chooser](../02-careers/README.md)) for technical questions. This file covers the process.
 
 ## Interview types
 
